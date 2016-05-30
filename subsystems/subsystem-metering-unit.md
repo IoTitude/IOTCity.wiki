@@ -16,9 +16,9 @@ KaMU uses Kakke1.0 software to provide an IOT based solution of todays technolog
 
 These use cases can be used for approval test.
 
-* [Field Installer - Enable meter after installation](https://github.com/JAMK-IT/iot-city/wiki/Enable-the-meter-after-installation)
-* [Field Installer - Verify installation](https://github.com/JAMK-IT/iot-city/wiki/Verify-the-installation)
-* [Office Installer - Update meters](https://github.com/JAMK-IT/iot-city/wiki/Update-measurement-meters)
+* [Field Installer - Enable meter after installation](Enable-the-meter-after-installation)
+* [Field Installer - Verify installation](Verify-the-installation)
+* [Office Installer - Update meters](Update-measurement-meters)
 
 
 ### User Stories

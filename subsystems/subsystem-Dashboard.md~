@@ -21,8 +21,6 @@ Dashboard customizes to the needs of the different usergroups.
 * [Resident: Overview the sewer network](https://github.com/JAMK-IT/iot-city/wiki/Overview-the-sewer-network)
 
 
-
--->
 ### User Stories
 
 * As Office Installer I would like to see general overview of the system
@@ -38,9 +36,33 @@ Dashboard customizes to the needs of the different usergroups.
 * As a Resident I would like to get overview of the sewer network functionality on my neighbourhood
 
 ### View Mockup
+
+[Mockup of the application for the Office installer](https://ninjamock.com/s/VJ8TD)
 <!--
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+office installerin appis
+graafit yms detailed lehdelle
+tiketit paremmin näkyviin
+
+
+messaget mitä OI kiinnostaa
+ticketit
+service requestit (asennus, update yms)
+karttanäkymä tärkeämpi system adminidsratrislqawer
+
+
+meters= listassa suoraan täppä onko hengissä
+
+Tietona milloin viimeksi ollut päällä. päivitetty ymsymsym.
+
+
+Kartassa mittari nodet värikoodattu vihr, kelt, pun... harmaa Parametristä pitää sopia
+
+dropdown: ID, päivitykset, koneen tila, koneen kunto.
+
+Graafit voisi klikatessa laajentua
+Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodella värikoodataan)
 -->
+
 
 ### Functional Requirements
 
@@ -123,6 +145,7 @@ Dashboard customizes to the needs of the different usergroups.
 | Accepted/ Denied | Kaa integration | - |
 | Accepted/ Denied | Styles | - |
 | Accepted/ Denied | Data visualization | - |
+
 
 
 

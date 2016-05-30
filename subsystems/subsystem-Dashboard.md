@@ -11,14 +11,14 @@ Dashboard customizes to the needs of the different usergroups.
 ### Use Cases
 
 
-* [Office Installer: Receive work assignments](https://github.com/JAMK-IT/iot-city/wiki/Receive-work-assignments)
-* [Office Installer: Update and configure measurement meters](https://github.com/JAMK-IT/iot-city/wiki/Update-measurement-meters)
-* [Office Installer: Get detailed overview](https://github.com/JAMK-IT/iot-city/wiki/Get-detailed-overview-office)
-* [Service administrator: Get detailed overview](https://github.com/JAMK-IT/iot-city/wiki/Get-detailed-overview)
-* [Service administrator: Make service requests / tickets](https://github.com/JAMK-IT/iot-city/wiki/Make-service-requests)
-* [Service administrator: Distribute information to users](https://github.com/JAMK-IT/iot-city/wiki/Distribute-information-to-users)
-* [Service administrator: List malfunctioned devices](https://github.com/JAMK-IT/iot-city/wiki/List-malfunctioned-devices)
-* [Resident: Overview the sewer network](https://github.com/JAMK-IT/iot-city/wiki/Overview-the-sewer-network)
+* [Office Installer: Receive work assignments](Receive-work-assignments)
+* [Office Installer: Update and configure measurement meters](Update-measurement-meters)
+* [Office Installer: Get detailed overview](Get-detailed-overview-office)
+* [Service administrator: Get detailed overview](Get-detailed-overview)
+* [Service administrator: Make service requests / tickets](Make-service-requests)
+* [Service administrator: Distribute information to users](Distribute-information-to-users)
+* [Service administrator: List malfunctioned devices](List-malfunctioned-devices)
+* [Resident: Overview the sewer network](Overview-the-sewer-network)
 
 
 ### User Stories
@@ -130,7 +130,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 ### Testing Notes
 
 * User feedback should be taken into account as early as possible.
-* There will be automated tests ([example](https://github.com/JAMK-IT/iot-city/wiki/test-verify-metering-unit-activation))
+* There will be automated tests ([example](test-verify-metering-unit-activation))
 
 ### Status and Roadmap
 
