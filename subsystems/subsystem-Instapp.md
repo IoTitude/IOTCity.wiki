@@ -29,8 +29,9 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 
 ## View Mockup
 
-[Mock up side menu](http://ninjamock.com/s/R23TD)
+[Mock up side menu](http://ninjamock.com/s/R23TD)  
 [Mock up tabbed](https://ninjamock.com/s/BMLSD)
+
 ## Functional Requirements
 
 * Metering unit has a fixed MAC address.
