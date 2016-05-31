@@ -22,6 +22,7 @@ Actor: field installer
 
 * Field installer logs in to Instapp.
 * Field installer opens a list of tasks.
+* Field installer selects a task, gets more detailed view of the task and accepts it.
 
 ## Exceptions
 
