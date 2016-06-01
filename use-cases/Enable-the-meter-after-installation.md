@@ -1,5 +1,3 @@
-# Enabling the meter after installation
-
 As a field installer I need to enable the meter after installation
 
 ## Diagram
