@@ -236,7 +236,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 -->
 
-## [Use cases](https://github.com/JAMK-IT/iot-city/wiki/Use-cases-home)
+## [Use cases](Use-cases-home)
 
 ### Most important use cases
 

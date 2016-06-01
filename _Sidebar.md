@@ -1,4 +1,4 @@
-[Homepage](wiki)  
+[Homepage](https://github.com/IoTitude/IOTCity/wiki)  
 [About the company](About-the-company)  
 [Use Cases](Use-cases-home)  
 [Requirement Specification](Requirement-Specification)  
