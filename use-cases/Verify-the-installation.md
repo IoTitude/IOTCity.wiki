@@ -1,5 +1,3 @@
-# Verify the installation
-
 As a field installer I want to verify that I'm installing the correct meter in the right place.
 
 ## Diagram
