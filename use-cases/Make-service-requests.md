@@ -1,5 +1,3 @@
-# Make service requests / tickets
-
 As a service administrator I want to be able to make service requests / tickets in order to pass tasks to office installer.  
 
 ## Diagram
