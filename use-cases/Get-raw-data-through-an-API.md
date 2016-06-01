@@ -1,5 +1,3 @@
-# Get detailed overview (Office Installer)
-
 As an environment official I want to be able to get raw data through an API in order to get minute details of the system.
 
 ## Diagram

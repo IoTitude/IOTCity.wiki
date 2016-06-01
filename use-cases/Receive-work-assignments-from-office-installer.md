@@ -1,5 +1,3 @@
-# Receive work assignments from office installer
-
 As a field installer I need to be able to receive work assignments from the office installer.
 
 ## Diagram

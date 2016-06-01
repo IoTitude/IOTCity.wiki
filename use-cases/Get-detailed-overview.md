@@ -1,5 +1,3 @@
-# Get detailed overview
-
 As a service administrator I want to be able to get the detailed overview in order to manage the system.
 
 ## Diagram
@@ -28,7 +26,7 @@ Actor: Service administrator
 
 ##Blueprint diagram
 
-![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_4_transparent.png)
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_1_transparent.png)
 
 ## Exceptions
 
