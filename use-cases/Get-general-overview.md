@@ -27,7 +27,7 @@ Actor: official
 
 ##Blueprint diagram
 
-![Blueprint of the use case](Service_Blueprints/Use_Cases/Service_Blueprint_Official_1_transparent.png)
+![Blueprint of the use case](Service_Blueprint_Official_1_transparent.png)
 
 ## Exceptions
 
