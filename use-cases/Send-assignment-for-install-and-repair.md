@@ -1,5 +1,3 @@
-# Get general overview
-
 As an official I want to be able to send assignment for install and repair in order to update and maintain the system.
 
 ## Diagram
