@@ -1,5 +1,3 @@
-# Get detailed overview
-
 As a service administrator I want to be able to get the detailed overview in order to manage the system.
 
 ## Diagram
