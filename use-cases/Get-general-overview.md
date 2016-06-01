@@ -1,5 +1,3 @@
-# Get general overview
-
 As an official I want to be able to get the general overview in order to make informed decisions.
 
 ## Diagram
