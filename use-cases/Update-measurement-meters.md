@@ -1,5 +1,3 @@
-# Update measurement meters
-
 As an office installer I want to be able to update measurement meters remotely in order to maintain meters.
 
 ## Diagram
