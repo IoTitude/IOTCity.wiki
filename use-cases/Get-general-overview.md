@@ -25,6 +25,10 @@ Actor: official
   * Service administrator fills in username and password.
   * Service administrator clicks Login.
 
+##Blueprint diagram
+
+![Blueprint of the use case][Service_Blueprint_Official_1_transparent]
+
 ## Exceptions
 
 | Code | Name | What to do |
@@ -34,3 +38,4 @@ Actor: official
 ## End result
 
 Official sees a general overview of the service.
+
