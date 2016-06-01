@@ -1,4 +1,3 @@
-# List malfunctioned devices
 As a service administrator I want to be able to easily list malfunctioned devices.
 
 ## Diagram
