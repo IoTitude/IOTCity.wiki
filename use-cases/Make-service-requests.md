@@ -26,6 +26,10 @@ Actor: Service administrator
 * Service administrator fills the Ticket form with information about the problem.
 * Service administrator clicks the Send button.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_1_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

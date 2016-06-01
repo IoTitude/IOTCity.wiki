@@ -25,6 +25,10 @@ Actor: office installer
 * Office Installer fills in username and password.
 * Office Installer clicks Login.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Office_Installer_3_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

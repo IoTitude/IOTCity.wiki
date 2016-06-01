@@ -24,6 +24,11 @@ Actor: Office installer
 * Office installer selects one or more measurement meters.
 * Office installer clicks Update button.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Office_Installer_2_transparent.png)
+
+
 ## Exceptions
 
 | Code | Name | What to do |

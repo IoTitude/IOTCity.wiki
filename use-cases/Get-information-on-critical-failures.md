@@ -26,6 +26,10 @@ Actor: official
   * Service administrator clicks Login.
 * Critical information is available.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Official_2_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

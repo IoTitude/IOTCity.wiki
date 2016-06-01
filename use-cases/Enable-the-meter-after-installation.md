@@ -35,6 +35,10 @@ Using the serial number:
 * Field installer types in the serial number of the meter.
 * Field installer clicks the Enable button.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_2_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

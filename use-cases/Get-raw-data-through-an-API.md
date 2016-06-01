@@ -20,6 +20,10 @@ Actor: environment official
 
 * Environment official makes a call to the API through an external tool.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Environment_Official_1_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

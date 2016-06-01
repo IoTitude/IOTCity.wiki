@@ -24,6 +24,11 @@ Actor: official
 * Office installer makes the required setup and assigns field installer on the task.
 * Field installer executes the assignment and informs office installer.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Official_3_transparent.png)
+
+
 ## Exceptions
 
 | Code | Name | What to do |

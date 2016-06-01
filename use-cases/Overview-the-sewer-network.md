@@ -25,6 +25,10 @@ Actor: resident
 * Resident searches for the desired area by ex. postal code or address
 * Resident sees :+1: :-1:
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Resident_1_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

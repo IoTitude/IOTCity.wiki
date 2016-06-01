@@ -21,6 +21,10 @@ Actor: Service administrator
 * Service administrator clicks List measurement meters button.
 * Service administrator selects Sort list by device condition.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_3_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

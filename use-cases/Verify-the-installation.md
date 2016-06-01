@@ -26,6 +26,10 @@ Actor: Field installer
 * Field installer sees his current coordinates and the installation coordinates in the work assignment, and verifies that the coordinates match.
 * Field installer sees the meter serial number in the work assignment, and verifies that it matches with the meter he is about to install.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_3_transparent.png)
+
 ## Exceptions
 
 | Code | Name | What to do |

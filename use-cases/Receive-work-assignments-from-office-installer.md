@@ -24,6 +24,11 @@ Actor: field installer
 * Field installer opens a list of tasks.
 * Field installer selects a task, gets more detailed view of the task and accepts it.
 
+##Blueprint diagram
+
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Field_Installer_1_transparent.png)
+
+
 ## Exceptions
 
 | Code | Name | What to do |
