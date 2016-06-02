@@ -25,7 +25,7 @@ Actor: Service administrator
 
 ##Blueprint diagram
 
-![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_2_transparent.png)
+![Blueprint of the use case](images/Service_Blueprints/Use_Cases/Service_Blueprint_Service_Adminstrator_6_transparent.png)
 
 ## Exceptions
 
