@@ -30,7 +30,8 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 ## View Mockup
 
 [Mock up side menu](http://ninjamock.com/s/R23TD)  
-[Mock up tabbed](https://ninjamock.com/s/BMLSD)
+[Mock up tabbed](https://ninjamock.com/s/BMLSD)  
+[Mock up tabbed up](http://ninjamock.com/s/55VSD)
 
 ## Functional Requirements
 
@@ -61,3 +62,13 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 | Status | Feature |
 |:----:|:----:|
 | Accepted/Declined | - |
+
+### Roadmap
+
+* Make login screen
+* Get and display open tasks from BaasBox on the Instapp
+* Make detailed view of a task available
+* Make it possible to enable device and mark the task as done
+* Add QR reader for easy task finding
+* Enable logout
+* Make access tokens expire after a set time
