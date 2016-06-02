@@ -30,7 +30,8 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 ## View Mockup
 
 [Mock up side menu](http://ninjamock.com/s/R23TD)  
-[Mock up tabbed](https://ninjamock.com/s/BMLSD)
+[Mock up tabbed](https://ninjamock.com/s/BMLSD)  
+[Mock up tabbed up](http://ninjamock.com/s/55VSD)
 
 ## Functional Requirements
 
