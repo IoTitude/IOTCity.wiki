@@ -42,137 +42,178 @@ This is data structure of one measurement sample from one selected meter point.
 |  - | - | - | - | - | - |
 |  - | - | - | - | - | - |
 
-## Tietokanta arkkitehtuuri
-###Taulut ja käsitemalli
+## Datastructure
+###information and er-model
 [lucidchart](https://www.lucidchart.com/invitations/accept/75b24cc3-74a1-470f-a0b2-0efbe278b4fe)
 
 ![Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
 
 [Database](https://raw.githubusercontent.com/JAMK-IT/iot-city/master/PipelineDatabase.PNG)
 
-tila
+status
 
-|avain|lyhenne|tila|
-|---|---|---|
-|---|1|on|
-|---|0|off|
-|---|2|unknown|
+|id|status|
+|---|---|
+|1|on|
+|0|off|
+|2|unknown|
 
-lujuus
+durability: stiffness classification
 
-|avain|lujuus|selite|
-|---|---|---|
-|---|SN4|Kevyemmin kuormitetut kohteet, esim. peltoputkitukset, viheralueet ja yksityisteiden liittymärummut|
-|---|SN8|Raskaammin kuormitetut kohteet, esim. liikennealueet, tien- ja kadunrakentaminen.|
+|id|explanation|
+|---|---|
+|SN4|Lightly burdened area, example park, private area and field.|
+|SN8|Heavily burdened area, example traffic area and street construction.|
+|SN16|Heaviest burdened area, rare used.|
 
-tyyppi
+durability: pressure classification
 
-|avain|lyhenne|tyyppi|selite|
+|id|explanation|
+|---|---|
+|PN6|example gravity sewers|
+|PN10|example pressurized sewers|
+
+Example picture by VCG
+
+![Map](https://github.com/JAMK-IT/iot-city/blob/master/Mallikartta.PNG)
+
+gravity sewers
+
+In gravity sewers flowrate is around 0,4-0,9 m/s. Best possible flowrate is 0,6 m/s.
+
+|diameter|angle|angle(%)|volume flow|flowrate v=q/((pii*d^2)/4)|
 |---|---|---|---|---|
-|---|s|suora|suora putki|
-|---|hy|haarayhde|Jakaantuu kahteen suuntaan joko t tai y mallisesti|
-|---|kh|kaksoishaara|jakaantuu kolmeen suuntaan x-maisesti|
-|---|ky|kulmayhde|mutka|
+|200mm|7%|0,45|2,5l/s|---|
+|250mm|6%|---|---|---|
+|300mm|5%|0,30|6l/s|---|
+|400mm|3,5%|0,25|9l/s|---|
+|500mm|3%|0,20|14l/s|---|
+|600mm|2,5%|0,16|25l/s|---|
+|700-800mm|2%|0,13|35l/s|---|
+|1000mm|1,5%|0,10|---|---|
+|1200mm|1%|0,10|---|---|
 
-materiaali
+|diameter|angle(%)|volume flow|flowrate|angle(%)|volume flow|flowrate|
+|---|---|---|---|---|---|---|
+|225 mm|4,5 %|3,5 l/s|---|280 %|200 l/s|---|
+|300 mm|3 %|6 l/s|---|160 %|420 l/s|---|
+|400 mm|2,5 %|9 l/s|---|120 %|700 l/s|---|
+|500 mm|2 %|14 l/s|---|70 %|1200 l/s|---|
+|600 mm|1,6 %|25 l/s|---|50 %|1750 l/s|---|
+|800 mm|1 %|60 l/s|---|50 %|2250 l/s|---|
+|<800 mm|1 %|---|---|50 %|---|---|
 
-|avain|lyhenne|materiaali|materiaali_soveltuvuus_avain|
-|---|---|---|---|
-|---|Cu|kupari|kv, l, j, pi|
-|---|rst|ruostumaton teräs|kv, jv, sv, l, j, pi, h|
-|---|mp|mustaputki eli teräsputki|kv, jv, sv, l, j, pi, h|
-|---|mkmp|komposiitti eli monikerrosmuoviputki|kv, l, j|
-|---|PEH|kova eli korkeatiheyksinen polyeteeni|kv, jv, sv|
-|---|PEM|matalatiheyksinen polyeteeni|kv, jv, sv|
-|---|PEX|ristisiloitettu polyeteeni|kv, l, j|
-|---|PP|polypropeeni|kv, j, sv|
-|---|PVC|polyvinyylikloridi|jv, sv|
-|---|vr|valurauta|jv, sv|
+pressurized sewers
 
-materiaali_soveltuvuus
+In pressurized sewers flowrate is around 0,7-1,3 m/s. Best possible flowrate is 1,0 m/s. Lowest possible is 0,3-0,4 m/s, but there is change to sludge block the pipe.
 
-|avain|lyhenne|soveltuvuus|
-|---|---|---|---|
-|---|kv|Käyttövesi|
-|---|l|Lämmitys|
-|---|j|Jäähdytys|
-|---|pi|Paineilma|
-|---|jv|Jätevesi|
-|---|sv|Sadevesi|
-|---|h|Höyry|
+aptitude
+
+|id|aptitude|
+|---|---|---|
+|w|water|
+|h|heating|
+|c|cooling|
+|ca|compressed air|
+|sg|sewage|
+|r|rainwater|
+|st|steam|
+
+material
+
+|id|material|aptitude_id|
+|---|---|---|
+|Cu|copper|w, h, c, ca|
+|rst|stainless steel|w, sg, r, h, c, ca, st|
+|mp|black steel pipe|w, sg, r, h, c, ca, st|
+|mkmp|composite|w, h, c|
+|PEH|high-density polyethylene|w, sg, r|
+|PEM|low density polyethylene|w, sg, r|
+|PEX|cross-linked polyethylene|w, h, c|
+|PP|polypropylene|w, c, r|
+|PVC|polyvinyl chloride|sg, r|
+|vr|cast iron|sg, r|
+
+Location
+
+For location is used ETRS-TM35FIN cordinating system.
+
+![area](https://github.com/JAMK-IT/iot-city/blob/master/ETRS-TM35FIN_alue.PNG)
+
+![error](https://github.com/JAMK-IT/iot-city/blob/master/SuomenMitta.PNG)
+
+Example:
+
+Distance from equator to North
+
+N 7317652 = 7317 km 652 m
+
+Distance from from 19° meridian to West
+
+E 599457 = 599 km 457 m
+
+![example](https://github.com/JAMK-IT/iot-city/blob/master/ETRS-TM35FIN_alue_esim.png)
+
 
 ### Attribuuttimäärittely
-dbo.putki
+Apache Cassandra does not perform any checks on writes, so constraints are not possible right away with Cassandra.
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+dbo.pipe
+
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|nimi/tunnus|merkkijono|15|---|UQ|1|---|
-|maa_avain|viittaus|5|---|FK|1|---|
-|kaupunki_avain|viittaus|5|---|FK|1|---|
-|postinumero|merkkijono|10|---|---|1|---|
-|sijainti/koordinaatti|merkkijono|50|---|UQ|1|---|
-|korkeus|merkkijono|10|---|---|1|---|
-|halkaisija|merkkijono|10|---|---|1|---|
-|materiaali_avain|viittaus|4|---|FK|1|---|
-|tyyppi_avain|viittaus|2|---|FK|1|---|
-|lujuus_avain|viittaus|5|---|FK|1|---|
-|tila_avain|viittaus|1|---|FK|1|---|
-|virtausnopeus|merkkijono|10|---|---|1|---|
-|vedenpinta|merkkijono|10|---|---|1|---|
-|lämpötila|merkkijono|10|---|---|1|---|
-|sähkönjohtavuus|merkkijono|10|---|---|1|---|
-|paine|merkkijono|15|---|---|1|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|country_id|uuid|5|---|FK|1|---|
+|city_id|uuid|5|---|FK|1|---|
+|postalcode|text|10|---|---|1|---|
+|location|text|50|---|UQ|1|---|
+|elevation_sea|text|10|---|---|1|---|
+|diameter|text|10|---|---|1|---|
+|material_id|uuid|4|---|FK|1|---|
+|durability_id|uuid|5|---|FK|1|---|
+|status_id|uuid|1|---|FK|1|---|
+|energy|text|10|---|---|1|---|
+|flowrate|text|10|---|---|0|---|
+|surface|text|10|---|---|0|---|
+|temperature|text|10|---|---|0|---|
+|electrical_conductivity|text|10|---|---|0|---|
+|pressure|text|15|---|---|0|---|
+|time|timestamp|---|---|---|1|---|
 
-dbo.lujuus
+dbo.durability
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|lujuus|merkkijono|30|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|duarability|text|30|---|---|1|---|
+|explanation|text|100|---|---|0|---|
 
-dbo.maa
+dbo.country
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|maa|merkkijono|40|---|---|1|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|country|text|40|---|---|1|---|
 
-dbo.kaupunki
+dbo.city
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|kaupunki|merkkijono|50|---|---|1|---|
+|id|uuid|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|city|text|50|---|---|1|---|
 
-dbo.tyyppi
+dbo.material
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|2|---|---|1|---|
-|tyyppi|merkkijono|30|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|---|PK, UQ, Auto|1|Surregaatti|
+|material|text|50|---|---|1|---|
+|aptitude_id|uuid|---|---|FK|0|---|
 
-dbo.materiaali
+dbo.status
 
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
+|name|type|long|size|adjunct|mandatory|remark|
 |---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|5|---|---|1|---|
-|materiaali|merkkijono|50|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
-|soveltuvuus_avain|viite|100|---|FK|0|---|
-
-dbo.tila
-
-|nimi|tyyppi|pituus|koko|määre|pakollisuus|huomioita|
-|---|---|---|---|---|---|---|
-|avain|kokonaisluku|---|32bt|PK, UQ, Auto|1|Surregaatti|
-|lyhenne|merkkijono|1|---|---|1|---|
-|tila|merkkijono|15|---|---|1|---|
-|selite|merkkijono|100|---|---|0|---|
+|id|uuid|---|32bt|PK, UQ, Auto|1|Surregaatti|
+|status|text|15|---|---|1|---|
+|explanation|text|100|---|---|0|---|
