@@ -10,7 +10,7 @@ Actor: Service administrator
 
 ## Author Jaakko Pöyhönen
 
-  * 24.5.2016 / V 0.1  
+  * 24.5.2016 / V 0.2  
   * Process: Service administration	
 
 ## Preinformation
@@ -19,9 +19,9 @@ Actor: Service administrator
 
 ## Use case description
 
-* Service administrator clicks the Service message button.
-* Message box opens.
-* Service administrator types in a message.
+* Service administrator receives query from user via email or phone
+* Service administrator uses main view of the dashboard to look for the info
+* Service administrator answers user query via phone or email
 
 ##Blueprint diagram
 
