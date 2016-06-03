@@ -51,7 +51,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |lämpötila|C|
 |ominaissähkönjohtavuus|S/m|
 |paine|Pa|
-|aikaleima|time|
+|aikaleima|mittari mittaa|
 
 * Mittausdatalla on aikaleima
 * Generaattori ylikirjoittaa aina aiemmin tuotetun datan tietokannassa
