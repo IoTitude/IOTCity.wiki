@@ -40,24 +40,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen data
 
-|tarvittavat tiedot:|
-|---|
-|nimi|
-|maa|
-|kaupunki|
-|postinumero|
-|sijainti/koordinaatti|
-|korkeus merenpinnasta|
-|halkaisija|
-|materiaali|
-|tyyppi|
-|lujuus|
-|tila|
-|virtausnopeus|
-|vedenpinta|
-|lämpötila|
-|happamuus|
-|paine|
+|tarvittavat tiedot|yksikkö|
+|---|---|
+|nimi||
+|sijainti/koordinaatti|WGS84|
+|korkeus merenpinnasta|m|
+|tila|on/off/notresponding|
+|virtausnopeus|m/s|
+|vedenpinta|m|
+|lämpötila|C|
+|ominaissähkönjohtavuus|S/m|
+|paine|Pa|
+|aikaleima|time|
 
 * Mittausdatalla on aikaleima
 * Generaattori ylikirjoittaa aina aiemmin tuotetun datan tietokannassa
