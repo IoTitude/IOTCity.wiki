@@ -45,7 +45,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |nimi||
 |sijainti/koordinaatti|WGS84|
 |korkeus merenpinnasta|m|
-|tila|on/off/notresponding|
+|tila|mittari on/off/notresponding|
 |virtausnopeus|m/s|
 |vedenpinta|m|
 |lämpötila|C|
