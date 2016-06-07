@@ -79,28 +79,16 @@ Example picture by VCG
 
 gravity sewers
 
-In gravity sewers flowrate is around 0,4-0,9 m/s. Best possible flowrate is 0,6 m/s.
-
-|diameter|angle|angle(%)|volume flow|flowrate v=q/((pii*d^2)/4)|
-|---|---|---|---|---|
-|200mm|7%|0,45|2,5l/s|---|
-|250mm|6%|---|---|---|
-|300mm|5%|0,30|6l/s|---|
-|400mm|3,5%|0,25|9l/s|---|
-|500mm|3%|0,20|14l/s|---|
-|600mm|2,5%|0,16|25l/s|---|
-|700-800mm|2%|0,13|35l/s|---|
-|1000mm|1,5%|0,10|---|---|
-|1200mm|1%|0,10|---|---|
+In gravity sewers flowrate is around 0,4-0,8 m/s. Best possible flowrate is 0,6 m/s. Danger zone around 0,8-1,2 m/s Should not be over 1,2 m/s.
 
 |diameter|angle(%)|volume flow|flowrate|angle(%)|volume flow|flowrate|
 |---|---|---|---|---|---|---|
-|225 mm|4,5 %|3,5 l/s|---|280 %|200 l/s|---|
-|300 mm|3 %|6 l/s|---|160 %|420 l/s|---|
-|400 mm|2,5 %|9 l/s|---|120 %|700 l/s|---|
-|500 mm|2 %|14 l/s|---|70 %|1200 l/s|---|
-|600 mm|1,6 %|25 l/s|---|50 %|1750 l/s|---|
-|800 mm|1 %|60 l/s|---|50 %|2250 l/s|---|
+|225 mm|4,5 %|3,5 m^3/s|---|280 %|200 m^3/s|---|
+|300 mm|3 %|6 m^3/s|---|160 %|420 m^3/s|---|
+|400 mm|2,5 %|9 m^3/s|---|120 %|700 m^3/s|---|
+|500 mm|2 %|14 m^3/s|---|70 %|1200 m^3/s|---|
+|600 mm|1,6 %|25 m^3/s|---|50 %|1750 m^3/s|---|
+|800 mm|1 %|60 m^3/s|---|50 %|2250 m^3/s|---|
 |<800 mm|1 %|---|---|50 %|---|---|
 
 pressurized sewers
