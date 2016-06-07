@@ -83,12 +83,12 @@ In gravity sewers flowrate is around 0,4-0,8 m/s. Best possible flowrate is 0,6 
 
 |diameter|angle(%)|volume flow|flowrate|angle(%)|volume flow|flowrate|
 |---|---|---|---|---|---|---|
-|225 mm|4,5 %|15,9 l/s|0,4 m/s|280 %|15,9 l/s|0,8 m/s|
-|300 mm|3 %|28,3 l/s|0,4 m/s|160 %|15,9 l/s|0,8 m/s|
-|400 mm|2,5 %|50,3 l/s|0,4 m/s|120 %|15,9 l/s|0,8 m/s|
-|500 mm|2 %|78,5 l/s|0,4 m/s|70 %|15,9 l/s|0,8 m/s|
-|600 mm|1,6 %|113,1 l/s|0,4 m/s|50 %|15,9 l/s|0,8 m/s|
-|800 mm|1 %|201,1 l/s|0,4 m/s|50 %|15,9 l/s|0,8 m/s|
+|225 mm|4,5 %|15,9 l/s|0,4 m/s|280 %|31,8 l/s|0,8 m/s|
+|300 mm|3 %|28,3 l/s|0,4 m/s|160 %|56,5 l/s|0,8 m/s|
+|400 mm|2,5 %|50,3 l/s|0,4 m/s|120 %|100,5 l/s|0,8 m/s|
+|500 mm|2 %|78,5 l/s|0,4 m/s|70 %|157,1 l/s|0,8 m/s|
+|600 mm|1,6 %|113,1 l/s|0,4 m/s|50 %|226,2 l/s|0,8 m/s|
+|800 mm|1 %|201,1 l/s|0,4 m/s|50 %|402,1 l/s|0,8 m/s|
 |<800 mm|1 %|---|---|50 %|---|---|
 
 pressurized sewers
