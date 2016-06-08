@@ -90,7 +90,7 @@ SN8 = how durable the pipe is. In this case the pipe is suitable for heavily bur
 
 Another example: VJ PE 100 90x5,4 MM PN10
 
-Jv = what for the pipe is.
+VJ = what for the pipe is.
 
 PE 100 = what material the pipe is.
 
