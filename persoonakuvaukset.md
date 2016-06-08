@@ -50,7 +50,7 @@ Kysy vain!
 
 # First tier asiakaspalvelija 1
 
-![](https://pixabay.com/static/uploads/photo/2013/07/13/11/35/call-center-158443_960_720.png)
+<a href="url"><img src="https://pixabay.com/static/uploads/photo/2013/07/13/11/35/call-center-158443_960_720.png" height="256" width="256" ></a>
 
 ## Persoona
 
