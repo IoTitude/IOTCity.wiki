@@ -77,6 +77,18 @@ Example picture by FCG, Hämeenkyrö
 
 ![Map](https://github.com/JAMK-IT/iot-city/blob/master/Mallikartta.PNG)
 
+Reading information from map: Jv PVC 200 SN8
+Jv = what for the pipe is. In this case pipe is for sevage.
+PVC = what material the pipe is. In this case pipe's material is polyvinyl chloride.
+200 = Pipes diameter in millimeters.
+SN8 = how durable the pipe is. In this case the pipe is suitable for heavily burdened area.
+
+Another example: VJ PE 100 90x5,4 MM PN10
+Jv = what for the pipe is.
+PE 100 = what material the pipe is.
+90x5,4 MM = Pipes diameter (green color) and thickness (red color) in millimeters.
+PN10 = how durable the pipe is.
+
 gravity sewers
 
 In gravity sewers flowrate is around 0,4-0,8 m/s. Best possible flowrate is 0,6 m/s. Danger zone around 0,8-1,2 m/s Should not be over 1,2 m/s.
