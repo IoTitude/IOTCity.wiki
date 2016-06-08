@@ -59,8 +59,8 @@ Kysy vain!
 
 ### Arvot 
 
-Pitkämielinen ja uskoo ihmiseen hyvyyteen vuosien asiakaspalvelutyöskentelystä huolimatta.
-On sitä mieltä, että vaahtoavat asiakkaat ovat vain väärinymmärrettyjä sieluja.
+  * Pitkämielinen ja uskoo ihmiseen hyvyyteen vuosien asiakaspalvelutyöskentelystä huolimatta.
+  * On sitä mieltä, että vaahtoavat asiakkaat ovat vain väärinymmärrettyjä sieluja.
 
 ### Ryhmä/segmentti:
 
