@@ -47,6 +47,30 @@ Palvelun on ostettu omalta toimijaltaan, joka on fyysisesti luokassa D421
 
 Kysy vain!
 
+
+# First tier asiakaspalvelija 1
+
+![](https://pixabay.com/static/uploads/photo/2013/07/13/11/35/call-center-158443_960_720.png)
+
+## Persoona
+
+  * Heidi Havunen
+  * Heidi on 30-vuotias asiakaspalvelija. Hän on ulkoistetun asiakaspalveluyrityksen työntekijä.
+
+### Arvot 
+
+Pitkämielinen ja uskoo ihmiseen hyvyyteen vuosien asiakaspalvelutyöskentelystä huolimatta.
+On sitä mieltä, että vaahtoavat asiakkaat ovat vain väärinymmärrettyjä sieluja.
+
+### Ryhmä/segmentti:
+
+Asiakaspalvelija 
+   
+
+### Välineet ja vehkeet:
+
+Puhelin, tietokone
+
 # Viranomainen 1
 
 Simo Selin
