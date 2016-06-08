@@ -73,7 +73,7 @@ durability: pressure classification
 |PN6|example gravity sewers|
 |PN10|example pressurized sewers|
 
-Example picture by FCG
+Example picture by FCG, Hämeenkyrö
 
 ![Map](https://github.com/JAMK-IT/iot-city/blob/master/Mallikartta.PNG)
 
