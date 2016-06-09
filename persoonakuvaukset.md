@@ -119,7 +119,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 # Resident 2
 
-![](https://pixabay.com/static/uploads/photo/2013/07/12/16/25/baby-150882_960_720.png)
+<a href="url"><img src="https://pixabay.com/static/uploads/photo/2013/07/12/16/25/baby-150882_960_720.png" height="256" ></a>
 
 ## Persona
 
@@ -140,7 +140,7 @@ Mobile phone with large screen and short battery life.
 
 # Resident 3
 
-![](https://pixabay.com/static/uploads/photo/2012/04/24/13/36/old-40092_960_720.png)
+<a href="url"><img src="https://pixabay.com/static/uploads/photo/2012/04/24/13/36/old-40092_960_720.png" height="256" ></a>
 
 ## Persona
 
