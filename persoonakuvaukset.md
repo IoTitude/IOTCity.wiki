@@ -108,12 +108,56 @@ mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vieräht
 
 ### Ryhmä/segmentti:
 
+Citizen of the IOTCity
+
   * Arvo: Avoin etsijä
    
 
 ### Välineet ja vehkeet:
 
 Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+
+# Resident 2
+
+![](https://pixabay.com/static/uploads/photo/2013/07/12/16/25/baby-150882_960_720.png)
+
+## Persona
+
+  * Taneli Tuominen
+  * Taneli is 12 years old diginative person. He uses his phone for all activities and have no idea what a desktop computer is. He goes to school and tries to save money for newer version of the same phone he is already using because all the cool have newest gadgets.
+
+### Group/segment:
+
+Resident of the IOTCity
+ 
+### Values
+
+If I want something I want it now! 
+
+### Equipments:
+
+Mobile phone with large screen and short battery life.
+
+# Resident 3
+
+![](https://pixabay.com/static/uploads/photo/2012/04/24/13/36/old-40092_960_720.png)
+
+## Persona
+
+  * Eedward Jansson
+  * Eedward is a true old times gentleman. He is 79 years old and in a great shape. He enjoys reading daily magazines and literatyre from the last century. He have really bad sight and severe color blindness.   His eldest son bought him a laptop, which is rarely used. If Eedward needs information he still relies to his trusty 64 part encyclopedia rather than unreliable and hard to use laptop.
+
+### Group/segment:
+
+Resident of the IOTCity
+ 
+### Values
+
+Knowledge is more than equivalent to force.  
+
+### Equipments:
+
+Have a laptop computer, which he finds hard to use.
 
 # Asentaja 1
 
