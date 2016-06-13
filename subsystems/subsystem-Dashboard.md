@@ -8,21 +8,33 @@
 Dashboard in an overview of the components of the system. It allows user too get crasp of the current status of the backend, condition of the meters and measurements in one view.
 Dashboard customizes to the needs of the different usergroups.
 
+### Status and release map
+
+| Status | Step | Status |
+|:----|:----|:----|
+| Accepted/ Denied | Wireframe views | - |
+| Accepted/ Denied | Map integration | - |
+| Accepted/ Denied | Database connection | - |
+| Accepted/ Denied | Message system | - |
+| Accepted/ Denied | Kaa integration | - |
+| Accepted/ Denied | Styles | - |
+| Accepted/ Denied | Data visualization | - |
+
 ### Use Cases
 
-
+<!--
 * [Office Installer: Receive work assignments](Receive-work-assignments)
 * [Office Installer: Update and configure measurement meters](Update-measurement-meters)
 * [Office Installer: Get detailed overview](Get-detailed-overview-office)
 * [Service administrator: Get detailed overview](Get-detailed-overview)
 * [Service administrator: Make service requests / tickets](Make-service-requests)
 * [Service administrator: Distribute information to users](Distribute-information-to-users)
-* [Service administrator: List malfunctioned devices](List-malfunctioned-devices)
+* [Service administrator: List malfunctioned devices](List-malfunctioned-devices)-->
 * [Resident: Overview the sewer network](Overview-the-sewer-network)
 
 
 ### User Stories
-
+<!--
 * As Office Installer I would like to see general overview of the system
 * As Office Installer I would like to see issued tickets on general overview to be able to process them faster
 *  As Office Installer I would like to see meters, that are in undesiriable status to get them back online
@@ -33,11 +45,13 @@ Dashboard customizes to the needs of the different usergroups.
 * As a Service adminstrator I would like to make service tickets
 * As a Service adminstrator I would like to distribute information to users as easy as possible
 * As a Service adminstrator I would like to list malfunctioned devices
+-->
 * As a Resident I would like to get overview of the sewer network functionality on my neighbourhood
 
 ### View Mockup
 
-[Mockup of the application for the Office installer](https://ninjamock.com/s/VJ8TD)
+[Mockup of the application for the Citizen](http://ninjamock.com/s/BG5DD)  
+[Interaction demo of the application for the Citizen](https://www.dropbox.com/s/3i517co1jcqqi7h/dashboard_demo_uusi.mp4?dl=0)
 <!--
 office installerin appis
 graafit yms detailed lehdelle
@@ -88,63 +102,8 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 * Search basic information based on address (average water level etc?)
 * essential data mined from measurement meters data (average water level etc?)
 
-##### Official
-
-* Login required
-* General overview
-* Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
-
-##### Environment Official
-
-* Login required
-* General overview
-* Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
-* Access key to API
-
-##### Office Installer
-
-* Login required
-* General overview
-* Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
-* Access key to API
-* Message area with available updates, alerts about meters or system and alerts about unusual measurement data
-* List of all devices and their status
-* Ability to update meters
-* View to read full information about tickets
-
-##### Service Administrator
-
-* Login required
-* General overview
-* Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
-* Access key to API
-* Message area with available updates, alerts about meters or system and alerts about unusual measurement data
-* List of all devices and their status
-* View to make and send tickets
-
 ### Testing Notes
 
 * User feedback should be taken into account as early as possible.
 * There will be automated tests ([example](test-verify-metering-unit-activation))
-
-### Status and release plan
-
-| Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | Wireframe views | - |
-| Accepted/ Denied | Map integration | - |
-| Accepted/ Denied | Login system | - |
-| Accepted/ Denied | Database connection | - |
-| Accepted/ Denied | Ticket system | - |
-| Accepted/ Denied | Message system | - |
-| Accepted/ Denied | Kaa integration | - |
-| Accepted/ Denied | Styles | - |
-| Accepted/ Denied | Data visualization | - |
-
-
-
 
