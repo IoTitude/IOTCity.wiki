@@ -6,6 +6,12 @@
 * Ominaisuuden vastuuhenkilö: Sanna Räisänen
 * Status (Hyväksytty)
 
+## Kuvaus
+
+MitSim-simulaattorin avulla luodaan luentajärjestelmälle testi dataa virtuaalisille mittaripaikoille. 
+
+Oleellista on, että generoitu mittausdata käyttäytyy "todellisen" ympäristön mukaisesti
+
 ## Status and release map
 
 | Status | Step | Status |
@@ -14,15 +20,7 @@
 | Accepted/ Denied | Simulation of the flowrate of 10 datapoints | - |
 | Accepted/ Denied | Data generated to external database | - |
 | Accepted/ Denied | Real time data generation | - |
-| Accepted/ Denied | Simulation of clogging, misuse and fissures | - |
-
-## Kuvaus
-
-MitSim-simulaattorin avulla luodaan luentajärjestelmälle testi dataa virtuaalisille mittaripaikoille. 
-
-Oleellista on, että generoitu mittausdata käyttäytyy "todellisen" ympäristön mukaisesti
-
-  
+| Accepted/ Denied | Simulation of clogging, misuse and fissures | - |  
 
 ## Käyttötapaukset (Use Cases)
 
