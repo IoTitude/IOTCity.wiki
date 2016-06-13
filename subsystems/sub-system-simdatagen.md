@@ -41,7 +41,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Simulaattorilla simuloidaan 10 mittakaivon virtausta
 * Simulaattori luo dataa ulkoiseen tietokantaan mittareille kerättäväksi
 * Simulaattori päivittää mittakaivojen tietoja reaaliajassa
-* Simulaattorilla voidaan simuloida putken tukkeumia, väärin kytkettyjä putkia ja putken halkeamisia
+* Simulaattorilla voidaan simuloida putken tukkeumia, väärin kytkettyjä putkia ja putken halkeamia
 
 ## Järjestelmään liittyvät toiminnalliset vaatimukset
 
