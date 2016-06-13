@@ -57,12 +57,12 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 
 * User feedback should be taken into account as early as possible.
 
-### Release Plan for 0.1
+### Release Plan for 1.0
 
 | Status | Step | Status |
 |:----|:----|:----|
-| Accepted/ Denied | User can log in | - |
-| Accepted/ Denied | User can log out | - |
+| Accepted/ Denied | User can log in | Done |
+| Accepted/ Denied | User can log out | Done |
 | Accepted/ Denied | User can get a list of open tasks | - |
 | Accepted/ Denied | User can enable a device from open tasks | - |
 | Accepted/ Denied | User can disable a device from open tasks | - |
