@@ -6,6 +6,16 @@
 * Ominaisuuden vastuuhenkilö: Sanna Räisänen
 * Status (Hyväksytty)
 
+## Status and release map
+
+| Status | Step | Status |
+|:----|:----|:----|
+| Accepted/ Denied | sewer network simulation | - |
+| Accepted/ Denied | Simulation of the flowrate of 10 datapoints | - |
+| Accepted/ Denied | Data generated to external database | - |
+| Accepted/ Denied | Real time data generation | - |
+| Accepted/ Denied | Simulation of clogging, misuse and fissures | - |
+
 ## Kuvaus
 
 MitSim-simulaattorin avulla luodaan luentajärjestelmälle testi dataa virtuaalisille mittaripaikoille. 
