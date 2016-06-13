@@ -71,7 +71,6 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 * In Dashboard there is:
  * Message area for available updates, alerts about meters or system and alerts about unusual measuerement data
  * General overview of the sewer network on map
- * Link to list of all measurement meters
  * Some essential data mined from measurement meters data (average water level etc?)
 
 ### Non-Functional Requirements
