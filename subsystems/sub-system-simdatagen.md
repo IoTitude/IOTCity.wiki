@@ -35,6 +35,11 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ![](https://camo.githubusercontent.com/c609ea5e1dbb896f54940e829caef701308ce99d/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f66353336663264342d373435362d346161392d383636302d3664343362656531643733322f696d6167652e706e67)
 
+## Järjestelmän ominaisuudet
+
+* Simulaattori luo mahdollisimman todenmukaista dataa viemäriverkostosta
+* Simulaattorilla simuloidaan 10 mittakaivon virtausta
+* Simulaattori luo dataa ulkoiseen tietokantaan
 
 ## Järjestelmään liittyvät toiminnalliset vaatimukset
 
@@ -54,8 +59,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |paine|Pa|
 |aikaleima|time|
 
-* Simulaattorilla simuloidaan 10 mittapaikkaa
-* Simulaattori luo dataa ulkoiseen tietokantaan
 * Tarkistuskaivot 50 - 100 metrin välein
 * Isommat kuluttajat (kuten uimahalli)
 * Generaattori ylikirjoittaa aina aiemmin tuotetun datan tietokannassa
