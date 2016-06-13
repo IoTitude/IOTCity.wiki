@@ -39,21 +39,25 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 + Jokaisella simuloidulla mittapaikalla on itsenäinen data
+* Simulaattori tallentaa tietokantaan seuraavaa dataa:
 
 |tarvittavat tiedot|yksikkö|
 |---|---|
 |nimi||
-|sijainti/koordinaatti|WGS84|
+|sijainti/koordinaatti|KKJ=kartastokoordinaattijärjestelmä|
 |korkeus merenpinnasta|m|
-|tila|mittari on/off/notresponding|
+|tila|on/off/notresponding|
 |virtausnopeus|m/s|
 |vedenpinta|m|
 |lämpötila|C|
-|ominaissähkönjohtavuus|S/m|
+|sähkönjohtavuus||
 |paine|Pa|
-|aikaleima|mittari mittaa|
+|aikaleima|time|
 
-* Mittausdatalla on aikaleima
+* Simulaattorilla simuloidaan 10 mittapaikkaa
+* Simulaattori luo dataa ulkoiseen tietokantaan
+* Tarkistuskaivot 50 - 100 metrin välein
+* Isommat kuluttajat (kuten uimahalli)
 * Generaattori ylikirjoittaa aina aiemmin tuotetun datan tietokannassa
 
 ## Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
