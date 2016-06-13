@@ -63,12 +63,13 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 |:----:|:----:|
 | Accepted/Declined | - |
 
-### Roadmap
+### Release Plan
 
-* Make login screen
-* Get and display open tasks from BaasBox on the Instapp
-* Make detailed view of a task available
-* Make it possible to enable device and mark the task as done
-* Add QR reader for easy task finding
-* Enable logout
-* Make access tokens expire after a set time
+- 0.1 User can log in
+- 0.2 User can log out
+- 0.3 User can get a list of open tasks
+- 0.4 User can enable a device from open tasks
+- 0.5 User can disable a device from open tasks
+- 0.6 User can read the QR of a metering unit in order to find related open task
+- 0.7 Application uses tokens that expire
+- 0.8 Automatically get fresh tokens if logged in
