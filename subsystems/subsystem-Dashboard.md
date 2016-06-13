@@ -131,7 +131,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 * User feedback should be taken into account as early as possible.
 * There will be automated tests ([example](test-verify-metering-unit-activation))
 
-### Status and Roadmap
+### Status and release plan
 
 | Status | Step | Status |
 |:----|:----|:----|
