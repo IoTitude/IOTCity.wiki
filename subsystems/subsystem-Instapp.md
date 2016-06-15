@@ -56,27 +56,3 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 ## Testing Notes
 
 * User feedback should be taken into account as early as possible.
-
-### Release Plan for 0.1
-
-| Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | User can log in | Done |
-| Accepted/ Denied | User can log out | Done |
-
-### Release Plan for 0.2
-
-| Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | User can get a list of open tasks | - |
-| Accepted/ Denied | User can enable a device from open tasks | - |
-| Accepted/ Denied | User can disable a device from open tasks | - |
-
-### Release Plan for 0.3
-
-| Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | User can read the QR of a metering unit in order to find related open task | - |
-| Accepted/ Denied | Kaa integration | - |
-| Accepted/ Denied | Application uses tokens that expire | - |
-| Accepted/ Denied | Automatically get fresh tokens if logged in | - |
