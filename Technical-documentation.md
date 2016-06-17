@@ -88,7 +88,7 @@ Chapter presents an overview of the system that is being established, introducti
 
 ##2.1 Application area's description
 <!--
-Describing the environment for which the product or system is designed for. e.g Tampere University of Techonology's 
+Describing the environment for which the product or system is designed for. e.g Tampere University of Techonology's
 the student affairs office's hall reserving system.
 -->
 
@@ -143,6 +143,10 @@ This section portrays in great detail the software's division into subsystems, p
 Here you can also show different naming conventions, references to style guide etc. all things that are related to the implementation of the modules.
 -->
 
+### 3.2.1 KaMU activation process
+
+![kamu-activation-sequence.png](images/architecture/kamu-activation-sequence.png)
+
 ##3.3 Database architecture
 <!--
 This section presents files and databases, division into files and/or databases, links between files and databases, the organizing of files and databases, used database software (if there is), protection, recovery, insurance, maintenance, administration. Structure of the files and databases should be described (e.g charts aka relation depictions, if the implementation is done via relational database). In the design document, data content descriptions are converted into descriptions of the physical database. E.g when using a relational database, all the possible inheritance- and other relations of the definition document's data content are "unpacked" here. Also all the indexes required for the navigation are defined. Based of the description, one should be able to write the database when creating the necessary SQL-language's, create table- and create index- statements. Database solutions and files are depicted:
@@ -166,6 +170,10 @@ insurance aspects
 safety aspects
 -->
 
+### 3.3.1 BaasBox JSON data format
+
+[Instapp/Data specification](https://github.com/IoTitude/Instapp/wiki/Data-specification)
+
 ##3.4 Error and exception handling
 <!--
 Error and exception handling on a general (architectural) level. In chapter 4 it is depicted in detail on a modular level.
@@ -182,7 +190,7 @@ error message texts. Execution in abnormal situations belongs to the definition 
 <hr>
 # 4. Module/Class/Process-descriptions
 <!--
-This chapter's chapter structure is designed to fit the program's architecture: If one-dimensional division is enough, the portrayed method should be used (4.1 Module X, 4.2 Module Y...). If the program is divided e.g in packages, which contain several classes, it is recommended to make an own section for each package, whose subsection each class is described. 
+This chapter's chapter structure is designed to fit the program's architecture: If one-dimensional division is enough, the portrayed method should be used (4.1 Module X, 4.2 Module Y...). If the program is divided e.g in packages, which contain several classes, it is recommended to make an own section for each package, whose subsection each class is described.
 In extensive undertakings each package's or subsystem's internal structure is written on a separate design document. Of each module their function, connections to other parts, interface and implementation aspects are presented. Technical details must be explained so thoroughly, that by their description you can perform module testing as black box testing.
 -->
 
@@ -258,4 +266,3 @@ Useful thoughts collected during the project, which aren't designed more accurat
 
 <!--
 This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->
-
