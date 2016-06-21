@@ -10,15 +10,15 @@ Dashboard customizes to the needs of the different usergroups.
 
 ### Status and release map
 
-| Status | Step | Status |
+| Status | Step |
 |:----|:----|:----:|
-| Accepted | Wireframe views | - |
-| Accepted | Map integration | - |
-| Accepted | Database connection | - |
-| Accepted | Message system | - |
-| Accepted | Kaa integration | - |
-| Accepted | Styles | - |
-| Accepted | Data visualization | - |
+| Accepted | Wireframe views |
+| Accepted | Map integration |
+| Accepted | Database connection |
+| Accepted | Message system |
+| Accepted | Kaa integration |
+| Accepted | Styles |
+| Accepted | Data visualization |
 
 ##Release plan
 

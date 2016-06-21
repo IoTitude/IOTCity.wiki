@@ -10,17 +10,17 @@ Portal customizes to the needs of the different usergroups.
 
 ### Status and release map
 
-| Status | Step | Status |
-|:----|:----|:----:|
-| Accepted | Wireframe views | - |
-| Accepted | Map integration | - |
-| Accepted | Login system | - |
-| Accepted | Database connection | - |
-| Accepted | Kaa integration | - |
-| Denied | Ticket system | - |
-| Accepted | Styles | - |
-| Accepted | Data visualization | - |
-| Accepted | Message system | - |
+| Status | Step |
+|:----|:----|
+| Accepted | Wireframe views |
+| Accepted | Map integration |
+| Accepted | Login system |
+| Accepted | Database connection | 
+| Accepted | Kaa integration | 
+| Denied | Ticket system | 
+| Accepted | Styles | 
+| Accepted | Data visualization |
+| Accepted | Message system |
 
 
 ##Release plan
