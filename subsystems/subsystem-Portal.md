@@ -11,19 +11,44 @@ Portal customizes to the needs of the different usergroups.
 ### Status and release map
 
 | Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | Wireframe views | - |
-| Accepted/ Denied | Map integration | - |
-| Accepted/ Denied | Login system | - |
-| Accepted/ Denied | Database connection | - |
-| Accepted/ Denied | Ticket system | - |
-| Accepted/ Denied | Message system | - |
-| Accepted/ Denied | Kaa integration | - |
-| Accepted/ Denied | Styles | - |
-| Accepted/ Denied | Data visualization | - |
+|:----|:----|:----:|
+| Accepted | Wireframe views | - |
+| Accepted | Map integration | - |
+| Accepted | Login system | - |
+| Accepted | Database connection | - |
+| Accepted | Kaa integration | - |
+| Denied | Ticket system | - |
+| Accepted | Styles | - |
+| Accepted | Data visualization | - |
+| Accepted | Message system | - |
+
+
+##Release plan
+
+###Release plan for Portal 0.1
+| Feature | Status | 
+|:----|:----:|
+|Wireframe views| - |
+|Map integration| - |
+|Login system| - |
+
+###Release plan for Portal 0.2
+
+| Feature | Status | 
+|:----|:----:|
+|Database connection| - |
+|Kaa integration| - |
+|Data visualization tests| - |
+
+###Release plan for Portal 0.3
+
+| Feature | Status | 
+|:----|:----:|
+|Styles| - |
+|Data visualization| - |
+|Message system| - |
 
 ### Use Cases
-
 
 * [Office Installer: Receive work assignments](Receive-work-assignments)
 * [Office Installer: Update and configure measurement meters](Update-measurement-meters)
