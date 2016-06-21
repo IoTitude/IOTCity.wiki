@@ -11,14 +11,39 @@ Dashboard customizes to the needs of the different usergroups.
 ### Status and release map
 
 | Status | Step | Status |
-|:----|:----|:----|
-| Accepted/ Denied | Wireframe views | - |
-| Accepted/ Denied | Map integration | - |
-| Accepted/ Denied | Database connection | - |
-| Accepted/ Denied | Message system | - |
-| Accepted/ Denied | Kaa integration | - |
-| Accepted/ Denied | Styles | - |
-| Accepted/ Denied | Data visualization | - |
+|:----|:----|:----:|
+| Accepted | Wireframe views | - |
+| Accepted | Map integration | - |
+| Accepted | Database connection | - |
+| Accepted | Message system | - |
+| Accepted | Kaa integration | - |
+| Accepted | Styles | - |
+| Accepted | Data visualization | - |
+
+##Release plan
+
+###Release plan for Dashboard 0.1
+| Feature | Status | 
+|:----|:----:|
+|Wireframe views| - |
+|Map integration| - |
+
+###Release plan for Dashboard 0.2
+
+| Feature | Status | 
+|:----|:----:|
+|Database connection| - |
+|Kaa integration| - |
+|Data visualization tests| - |
+
+###Release plan for Dashboard 0.3
+
+| Feature | Status | 
+|:----|:----:|
+|Styles| - |
+|Data visualization| - |
+|Message system| - |
+
 
 ### Use Cases
 
