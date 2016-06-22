@@ -431,6 +431,9 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ##  Publishing plan and order of importance
 
+### Roadmap for the IOTCity service components
+![Roadmap for the IOTCity service components](IOTCity-Roadmap_transparent.png)
+
 <!--
 
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)

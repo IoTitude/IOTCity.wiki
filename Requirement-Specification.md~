@@ -236,7 +236,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 -->
 
-## [Use cases](https://github.com/JAMK-IT/iot-city/wiki/Use-cases-home)
+## [Use cases](Use-cases-home)
 
 ### Most important use cases
 
@@ -296,14 +296,14 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 | Name | Status | 
 |:-----|:-----|
-| [Mesos](https://github.com/JAMK-IT/iot-city/wiki/sub-system-Mesos) |  |
-| [SimDatGen (SDG)](https://github.com/JAMK-IT/iot-city/wiki/sub-system-simdatagen) |  |
-| [Dashboard](https://github.com/JAMK-IT/iot-city/wiki/subsystem-Dashboard) |  |
-| [Instapp](https://github.com/JAMK-IT/iot-city/wiki/subsystem-Instapp) |  |
-| [Metering unit](https://github.com/JAMK-IT/iot-city/wiki/subsystem-metering-unit) |  |
-| [Rancher](https://github.com/JAMK-IT/iot-city/wiki/subsystem-Rancher-ajoalusta) |  |
-| [SDN](https://github.com/JAMK-IT/iot-city/wiki/subsystem-SDN-verkkoratkaisu) |  |
-| [MitSim](https://github.com/JAMK-IT/iot-city/wiki/subsysten-MitSim-mittarisimulaattori) |  |
+| [Mesos](sub-system-Mesos) |  |
+| [SimDatGen (SDG)](sub-system-simdatagen) |  |
+| [Dashboard](subsystem-Dashboard) |  |
+| [Instapp](subsystem-Instapp) |  |
+| [Metering unit](subsystem-metering-unit) |  |
+| [Rancher](subsystem-Rancher-ajoalusta) |  |
+| [SDN](subsystem-SDN-verkkoratkaisu) |  |
+| [MitSim](subsysten-MitSim-mittarisimulaattori) |  |
 
 
 ### Functional requirements
@@ -430,6 +430,8 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 
 ##  Publishing plan and order of importance
+
+![](IOTCity-Roadmap_transparent.png)
 
 <!--
 
