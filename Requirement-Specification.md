@@ -425,7 +425,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 ##  Publishing plan and order of importance
 
 ### Roadmap for the IOTCity service components
-![Roadmap for the IOTCity service components](IOTCity-Roadmap_transparent.png)
+![Roadmap for the IOTCity service components](images/IOTCity-Roadmap_transparent.png)
 
 <!--
 
