@@ -113,9 +113,9 @@ Identified personas, which are created to help develop service
   * [Tester 1](persoonakuvaukset)
 
 Muut  
-  * [IOTCity service provider/developer](iot-city-palvelun-toimittaja)
-  * [IOTCity service network operator](verkkopalvelujen-operaattori)
-  * [IOTCity-service cloud infrastructure vendor](pilvi-infran-toimittaja)
+  * [IOTCity service provider/developer IoTitude](http://iotitude.github.io/)
+  * [Network operator Overflow](https://overflowjamk.github.io/)
+  * [Cloud infrastructure vendor Kumos](http://kumos.github.io/)
   * [Measuring device - HW ?](alijärjestelmä-mittalaite)
 
 ## Stakeholders map from the personas viewpoints
@@ -425,7 +425,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 ##  Publishing plan and order of importance
 
 ### Roadmap for the IOTCity service components
-![Roadmap for the IOTCity service components](IOTCity-Roadmap_transparent.png)
+![Roadmap for the IOTCity service components](images/IOTCity-Roadmap_transparent.png)
 
 <!--
 
