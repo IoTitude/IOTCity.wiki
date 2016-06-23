@@ -89,13 +89,6 @@ Timetable is directional and will be changed over time.
 ## Identified stakeholders and customers to the service/software
 
 
-
-### Stakeholders
-
-Tässä kappaleessa kuvataan kuka on kiinnostunut CityIOT-palvelusta tai haluaa olla vaikuttamassa sen kehittämiseen?
-
-
-
 ### Identified stakeholders
 
 * JAMK software-, network-, media- ja cybertechnology sectors
@@ -122,7 +115,7 @@ Identified personas, which are created to help develop service
 Muut  
   * [IOTCity service provider/developer](iot-city-palvelun-toimittaja)
   * [IOTCity service network operator](verkkopalvelujen-operaattori)
-  * [IOTCity-service cloud infrastructure vendoe](pilvi-infran-toimittaja)
+  * [IOTCity-service cloud infrastructure vendor](pilvi-infran-toimittaja)
   * [Measuring device - HW ?](alijärjestelmä-mittalaite)
 
 ## Stakeholders map from the personas viewpoints
@@ -431,7 +424,8 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ##  Publishing plan and order of importance
 
-![](IOTCity-Roadmap_transparent.png)
+### Roadmap for the IOTCity service components
+![Roadmap for the IOTCity service components](IOTCity-Roadmap_transparent.png)
 
 <!--
 

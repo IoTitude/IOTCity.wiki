@@ -1,75 +1,77 @@
-## CITY IOT-sidosryhmä persoonat:
+## IOTCity stakesholders and personas:
 
-# IOTCity-palvelun kehittäjä
+# IOTCity service provider and developer
 
-![](https://openclipart.org/image/300px/svg_to_png/46141/Group-of-People-01.png&disposition=attachment)
-
-Placeholder "Karamba Oy"
+![](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo_subtitle.png)
 
 
+IoTitude is IOTCity service developer and provider. Its goal is to provide high performance real time monitoring solutions to sewer and drain water networks.  
 
-IOTCity-palvelun kehittäjä on yritys, jonka missiona on luoda viemärien virtauksen seurantaan palvelu, joka valloittaa maailman!
+Company buys network and cloud solutions from other companies to provide ultimate performance.alvelut.
 
-Yritys ostaa muilta palvelutarjoajilta osakokonaisuuksia, kuten verkkoratkaisut ja IAAS-pilvipalvelut.
+#Network operator Overflow 
 
-#Verkkopalveluoperaattori 
+![](https://overflowjamk.github.io/images/overflow_logo_nega.png)
 
-![](https://openclipart.org/image/300px/svg_to_png/14751/cibo00-International-Network-2.png&disposition=attachment)
+Overflow provides DHCP, DNS and SDN solutions to IOTCity service
 
-Placeholder "Carillo Oy" nimetään tiimi myöhemmin
 
-Verkko-operaattorilla tarkoitetaan IOTCity-palvelussa palvelun tarjoajaa, joka tuottaa verkkoratkaisut [IOTCity-palvelun kehittäjille](iot-city-palvelunkehittäjä)
+# Cloud infra provider Kumos
 
-# Pilvi-infran toimittaja
+![](http://kumos.github.io/)
 
-![](https://openclipart.org/image/300px/svg_to_png/185355/Happy-Cloud.png&disposition=attachment)
+Cloud infra is used in IOTCity service as running environment for all subsystem components.  
+Cloud infra is physically located in room D421.
 
-Placeholder "CloudBoys"-nimetään tiimi myöhemmin
 
-Pilvi infralla tarkoitetaan IOTCity-palvelussa ajoympäristöä, jossa palvelun eri komponentit toimivat.
-Palvelun on ostettu omalta toimijaltaan, joka on fyysisesti luokassa D421
 
-# Testaaja 1
+# Tester 1
 
 ![]()
 
-## Persoona
+## Persona
 
   * Mauri Murmeli
-  * Mauri on 29-vuotias ohjelmistotestaaja. Hän toimii IOTCity-palvelu testauksessa eri tehtävissä.
+  * Mauri is 29 years old software tester. He is working in IoTitude as a software tester
 
-### Ryhmä/segmentti:
 
-  * Arvo: Kyllä sieltä reikä löytyy, kun vähän runnotaan....
+### Values
+
+  * There is a bug and I will find it!!
    
+### Group/Segment:
 
-### Välineet ja vehkeet:
-
-Kysy vain!
+  * Worker on the IoTitude
 
 
-# First tier asiakaspalvelija 1
+### Tools and equipment
+
+Just ask!
+
+
+# First tier customer servicer 1
 
 <a href="url"><img src="https://pixabay.com/static/uploads/photo/2013/07/13/11/35/call-center-158443_960_720.png" height="256" width="256" ></a>
 
-## Persoona
+## Persona
 
   * Heidi Havunen
-  * Heidi on 30-vuotias asiakaspalvelija. Hän on ulkoistetun asiakaspalveluyrityksen työntekijä.
+  * Heidi is 30 years old customer serice worker.
 
-### Arvot 
+### Values 
 
-  * Pitkämielinen ja uskoo ihmiseen hyvyyteen vuosien asiakaspalvelutyöskentelystä huolimatta.
-  * On sitä mieltä, että vaahtoavat asiakkaat ovat vain väärinymmärrettyjä sieluja.
+  * Tolerant and believes that there is good will in every person even if wor in customer service sometimes can unhinge her beliefs.
+  * Thinks that raging customers are only misunderstood souls.
 
-### Ryhmä/segmentti:
+### Group/Segment:
 
-Asiakaspalvelija 
+  *  Works on outsourced customer service call center.
    
 
-### Välineet ja vehkeet:
+### Tools and equipment
 
-Puhelin, tietokone
+  * Phone
+  * Computer
 
 # Viranomainen 1
 
@@ -78,181 +80,250 @@ Simo Selin
 ![](https://openclipart.org/image/300px/svg_to_png/194882/old-man-corncob-pipe.png&disposition=attachment)
 
 (OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
+Simo is 55 years old master of political sciences. He works as expert specialist to Valvira on environment safety and hygiene. Simo lives in the city and enjoys evening strolls on the park and attending classical conserts with his lovely wife.  
+He is a bit animal rights activists.  
+Simo is higly interested in regional government and changes on government.  
+Simo has purebred Asian elkdog Kalle and miniature schnauzer Köntsä. 
 
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
+### Values  
 
-### Arvot  
+Conservative but interested in technology.
 
-Konservatiivinen, mutta kiinnostunut teknologiasta
+### Group/Segment:
 
-### Ryhmä/segmentti:
+Official on the city where IOTCity service is provided.
 
-Viranomainen
+### Tools and equipment
 
-### Välineet ja vehkeet:
-
-Käytössä yleensä kannettava tietokone (PC)
+  * Computer
 
 
 
-# Asukas 1
+# Resident 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/179839/man-with-sleepy-face.png&disposition=attachment)
 
-## Persoona
+## Persona
 
   * Karel Tammimäki
-  * Karel on 46-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Karel asuu Petäjävedellä omakotitalossa. Hän harrastaa omavaraistaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä. Suuri ongelma viemäröinnin ratkaisu, joka tulee maksamaan aika paljon.
+  * Karel is 46 years old occupational therapist student. He formerly worked as an artesan, but decided to take steep turn on his career path due to poor demand for artesan work.  
+  * Karel lives in Petäjävesi in a detached house
+  * Hobbies include autarky and ethical way of life
+  * Family of Tammimäki has a farmstead which has been empty for the past 10 years. Farm would benefit if it could be repurposed. Water piping and especially sewer is going to need costly renovation.
 
-### Ryhmä/segmentti:
+### Values  
 
-  * Arvo: Avoin etsijä
-   
+Free soul to explore new possibilities.
 
-### Välineet ja vehkeet:
+### Group/Segment:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+Resident of the city, which uses IOTCity
 
-# Asentaja 1
+### Tools and equipment
+
+  * PC
+  * Smartphone 
+
+# Resident 2
+
+<a href="url"><img src="https://pixabay.com/static/uploads/photo/2013/07/12/16/25/baby-150882_960_720.png" height="256" ></a>
+
+## Persona
+
+  * Taneli Tuominen
+  * Taneli is 12 years old diginative person. He uses his phone for all activities and have no idea what a desktop computer is. He goes to school and tries to save money for newer version of the same phone he is already using because all the cool have newest gadgets.
+
+### Group/segment:
+
+Resident of the city, which uses IOTCity
+ 
+### Values
+
+If I want something I want it now! 
+
+### Equipments:
+
+Mobile phone with large screen and short battery life.
+
+# Resident 3
+
+<a href="url"><img src="https://pixabay.com/static/uploads/photo/2012/04/24/13/36/old-40092_960_720.png" height="256" ></a>
+
+## Persona
+
+  * Eedward Jansson
+  * Eedward is a true old times gentleman. He is 79 years old and in a great shape. He enjoys reading daily magazines and literatyre from the last century. He have really bad sight and severe color blindness.   His eldest son bought him a laptop, which is rarely used. If Eedward needs information he still relies to his trusty 64 part encyclopedia rather than unreliable and hard to use laptop.
+
+### Group/segment:
+
+Resident of the city, which uses IOTCity
+ 
+### Values
+
+Knowledge is more than equivalent to force.  
+
+### Equipments:
+
+  * Laptop computer, which he finds hard to use
+
+# Office Installer
 
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
   * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Jarno is 28 years old BBA. 
+  * Graduated from JAMK just a gouple years ago. He has been B2B project sales person on wasterycling company, but was hired recently to take responsibilities on IOTCity KaMU meters maintanence
+  * Likes to try out different sports.
+  * Lives in Muurame in rowh house with his three domestic shorthair cats Vamppi, Skepa and Jarna.
 
-  * Arvo: Uskalikot, vaikuttajat
+### Values
 
-
-### Ryhmä/segmentti:
-
-* Asentaa CityIOT-järjestelmään mittapisteitä tilauksen mukaan
-
-### Välineet ja vehkeet:
-
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Daredevil, influencal person
 
 
-# Asentaja 2
+### Group/Segment:
+
+  * Worker on the IoTitude
+  * Works on remote maintanence of the measurement units.
+
+### Tools and equipment
+
+  * Diverse technical equipment when working
+  * Entertainment equipment at work. Uses a lot of streaming services
+  * As a hobbyist has done some in house automation electronic systems
+
+
+# Field installer
 
 ![](https://openclipart.org/image/300px/svg_to_png/62575/1274679653.png&disposition=attachment)
 
-### Persoona
+### Persona
 
-Matias Moilanen
+  * Matias Moilanen
 
-Matias on vuoden 2014 abiturientti Hän kirjoitti M:n paperit Lyseosta, minkä
-jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
-tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
-Arvo: uskalikko
-
-### Ryhmä/segmentti:
-
-* Asentaa CityIOT-järjestelmään mittapisteitä tilauksen mukaan hankaliin olosuhteisiin... ?
-
-### Välineet ja vehkeet:
-
-Vehkeet kunnossa!
+  * Matias is class 2014 candidate for the matriculation examination and got M grades.
+  * After that went to work as an agency worker.
+  * Hobbies include care of exotic animals like a monitor lizard and tarantula.
 
 
+### Values
 
-# Palveluvalvoja 1 
+Daredevil
+
+### Group/Segment:
+
+* Outsourced measurement unit installer
+
+### Tools and equipment
+
+All working loud and clear!
+
+
+# System Administrator
 
 ![](https://openclipart.org/image/300px/svg_to_png/167072/Serious-woman.png&disposition=attachment)
 
 
-Maija Laatikka
-Maija on 34-vuotias 
-CityIOT-tilannekuvapalvelun ylläpitäjä 
-Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä
+* Maija Laatikka
+* 34 years old 
+* Administrator of the IOTCity live status service
+* Maija lives in Jyväskylä
+* Hobbies include riverdance, wine making and blog about wine making
+* Helps her old neighbour by taking her dog out
 
-Arvo: Sijoittuu arvokeskiöön
+### Values
 
-### Ryhmä/segmentti:
+* Likes to stay in the safe middleground when it comes to values
 
-* CITY-IOT palvelunvalvoja
+### Group/Segment:
 
-Pet Capsule-hoitokotiyrittäjä ?
+* Worker on the IoTitude
 
-### Välineet ja vehkeet:
+### Tools and equipment
+
+* All the tools that company provides
 
 
-
-
-# Aktivisti 1
+# Activist
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
-Kalervo Pulsu
-Kalervo on 60-vuotias , joka harrastaa kalastusta ja on myös innokas metsämies.
-Metsästyskaverina Kalervolla on verikoira Keijo. Keijo mekkaloi luonteensa mukaisesti äänekkäästi hakkuen, joten sille on rakennettu äänieristetty häkki. Keijo on myös innokas järsimään ympäristöään. Kalervolla on todettu värisokeus, joka joissain tilanteissa hankaloittaa elämää.   
+* Kalervo Pulsu
+* 60 years old
+* Hobbies include fishing and hunting
+* Has loudmouthed a bloodhound Keijo, who likes gnaw things
+* Kalervo is colorblind, which makes life sometimes difficult.
 
-### Ryhmä/segmentti:
+### Group/Segment:
 
-Ympäristöaktiivi
+Environment activist
 
-### Välineet ja vehkeet:
+### Tools and equipment
 
-# Ympäristöviranomainen 
+# Environment official
 
 ![](https://openclipart.org/image/300px/svg_to_png/127939/Himself.png&disposition=attachment)
 
-### Persoona
+### Persona
 
-Mauri Loikkanen 
+* Mauri Loikkanen 
+* 49 years old.
+* Studies psycholog
+* Mauri composes raports about city enviroment to citys website
 
-Mauri on 49-vuotias tilastotieteen ja psykologian opiskelija, joka opintojen ja erinäisten polkujen myötä siirty työskentelemään kaupungin ympäristötarkastajana. Mauri koostaa kaupungin verkkosivustolle erilaisia asuinympäristön tilaan liittyviä raportteja.
+### Values
 
-Arvo: Tarkka tieto on jokaisen oikeus
+Accurate data is everyones priviledge
 
-### Ryhmä/segmentti:
+### Group/Segment:
 
-CityIOT-palvelun hyödyntäjä
+* Utilizer of the data provided by the IOTCity service
 
-### Välineet ja vehkeet:
+### Tools and equipment
 
-# Uhka
+# Threat
 
-### Marko "sikapoika26" Rempola 
+### Marko "rascalboy26" Rempola 
 
 ![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
 
-### Persoona
+### Persona
 
-Marko oli aloitteleva kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Tämän seurauksena pahantekeminen muuntui hänellä primääritarpeekseen. Viettää paljon aikaa sängyssään..
+* Marko was a starting flower shop entrepreneur. He was poisoned by an unkonwn plant. As a result trouble making became his primary goal in life.
+* Lies most of the time in bed tinkering about the next prank
 
-Arvo: Elämässä tärkeää saada paljon aikaan....?
+### Values
 
-### Ryhmä/segmentti:
+Trash everything!
 
-Paskaks kaikki!
+### Group/Segment:
 
-### Välineet ja vehkeet:
+Resident of the city, which uses IOTCity
 
-Jamppa pysyy käyttämään iPadiä, joka on aina vuoteen vieressä
+### Tools and equipment
+
+Marko uses ipad, which is always next to his bed
 
 # Sijoittaja
 
 ![](https://openclipart.org/image/300px/svg_to_png/161707/womanshappyface.png&disposition=attachment)
 
-### Sijoittaja 
+### Investor 
 
-Eliisa Awardson
+* Eliisa Awardson
+* 85 years old
+* Has found new hobby in investing
+* Eliisa was working in Berlins zoo when she was young which left her a desire to take care of animals
+* Importance of enviromental rationality is show in her investment objects
 
-Eliisa on 85-vuotias vanharouva, joka harrastaa sijoitustoimintaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Ympäristön merkitys on hänelle tärkeä, kun hän valitsee sijoituskohteensa.
 
-Arvo: Sijoittaminen on arvo sinänsä!
+### Values
 
-### Ryhmä/segmentti:
+Investring is a value in itself!
+### Group/Segment:
 
-Sijoittaa palveluun
+* Investor of the service
 
-### Välineet ja vehkeet:
+### Tools and equipment
 
 Eliisa voi osallistua videopuheluun, kunhan se on riittävän yksinkertaista
