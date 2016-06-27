@@ -64,9 +64,6 @@ Piippukatu 2, 40100 Jyväskylä Room D555
 JAMK Challenge Factory 2016
 Piippukatu 2, 40100 Jyväskylä
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
-
 ### Timetable
 
 Timetable is directional and will be changed over time.
@@ -78,7 +75,7 @@ Timetable is directional and will be changed over time.
 
 
 | Sprint | Start | End | | |
-|:-----:|:-----:|:-----:|:-----:|:-----:|
+|:-----|:-----|:-----|:-----|:-----|
 | Challenge Factory starting point | 16.5.2016 | 17.5.2016 |  | P1 |
 | Orientation to the assignment and meeting with stakeholders | 18.5.2016 | |  | P1 |
 | Orientation to companies | 23.5.2016 |  |  | P1 |
@@ -103,16 +100,16 @@ Timetable is directional and will be changed over time.
 
 Identified personas, which are created to help develop service
 
-  * [Resident 1](persoonakuvaukset)
-  * [Technician 1](persoonakuvaukset)
-  * [Technician 2](persoonakuvaukset)
-  * [Enviroment inspector](persoonakuvaukset)
-  * [Official 1](persoonakuvaukset)
-  * [Supervisor 1](persoonakuvaukset)
-  * [Activist 1 ](persoonakuvaukset)
-  * [Tester 1](persoonakuvaukset)
+  * [Residents ](personas)
+  * [Office Installer](personas)
+  * [Field Installer](personas)
+  * [Enviroment official](personas)
+  * [Official](personas)
+  * [System Admininstrator](personas)
+  * [Activist](personas)
+  * [Tester](personas)
 
-Muut  
+Others  
   * [IOTCity service provider/developer IoTitude](http://iotitude.github.io/)
   * [Network operator Overflow](https://overflowjamk.github.io/)
   * [Cloud infrastructure vendor Kumos](http://kumos.github.io/)
@@ -126,19 +123,18 @@ Muut
 
 ## General Customer Journey
 
-Technician 1 installs measuring device to sewer pipe. It collects following parameters:
+Field installer installs measuring device to sewer pipe. It collects following parameters:
 
 * Flow rate liter/hour
-* Waterlevel (0-100%)
-* Diameter of the sewer pipe (5-150cm)
-* Location
+* Waterlevel
+* Electricity resistance
 
 More coming!
-
+<!--
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
   *  Kuva seurantapalvelun toiminnasta
-
+-->
 
 ## Service Domain areas
 
@@ -149,17 +145,14 @@ Providers of subsystems  (19.5.2016 ) are:
 * Kumos oy (produces computing and machine resources to run the service)
 * IOTCity service
 
+Service providers neede to serve IOTCity service are located in these rooms
 
-IOTCity-palvelu perustuu itse palveluun ja sen alijärjestelmiin (Sub System).
-Alijärjestelmät ovat (19.5.2016 )seuraavat:
+| Company | Office |
+|:-----|:-----|
+|IoTitude|D407|
+|Kumos|D421|
+|Overflow|D406.1|
 
-* verkkoratkaisut (Tuottaa SDN-pohjaisen luentaverkon ja muun projektityöskentelyn)
-* pilvi-infra (Tuottaa laskenta/koneresurssit palvelun pyörittämiseen)
-* IOTCity palvelu
-
-Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna loogisesti seuraaviin tilohin:
-
-![](https://www.lucidchart.com/publicSegments/view/c219ba2a-5c61-406d-881c-44ed55a01878/image.png)
 
 ## Business Model Canvas of the service for the public service client
 
@@ -168,18 +161,18 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ## Sectors of the IOTCity service
 
-| Komponentti | Mikä |
-|:--:|:--:|
+| Component | Name |
+|:--|:--|
 | BigData-tietokannat | CityIOT-palvelun tietovarasto |
-| Dashboard | |
+| Resident application |[Dashboard](subsystem-Dashboard) |
 | Metering Middleware System | Kaa |
 | SDN metering network | |
-| Meter unit | [Sub system metering unit](subsystem-metering-unit) |
-| Instapp |  [sub system Instapp](subsystem-Instapp) |
+| Meter unit | [KaMU](subsystem-metering-unit) |
+| Instapp |  [Instapp](subsystem-Instapp) |
 | Service Execution Platform | |
-| Service Operations | |
-| MitSim-simulator |
-| SimDataGen-generator |
+| Service Operations |[Portal](subsystem-Portal) |
+| MitSim-simulator ||
+| SimDataGen-generator ||
 
 ![](https://www.lucidchart.com/publicSegments/view/f536f2d4-7456-4aa9-8660-6d43bee1d732/image.png)
 
@@ -194,24 +187,23 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 * Mittaustiedon visualisointi
 * Mittarin ohjelmistopäivitys
 * Ison mittauksen tekeminen
-
-
-### Asiakaspolku mittarin asennus [asentaja_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-
-### Mittaustiedon kerääminen [asiakas_1] näkökulmasta
+-->
+<!--
+Asiakaspolku mittarin asennus [asentaja_1] näkökulmasta
 
 * lorem ipsum
 * Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+
+Mittaustiedon kerääminen [asiakas_1] näkökulmasta
 
 * lorem ipsum
 * Blue Print-kuva ?
 
+Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+
+* lorem ipsum
+* Blue Print-kuva ?
 -->
 
 ## Most important subsystems/components/features
@@ -222,37 +214,15 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 * SDN-verkko
 * Mittalaitteen hyväksyntä luentaan
 
-### Ominaisuus 1 -
-### Ominaisuus 2 - mittarointi ohjelmisto (KakkeMeter)
-### Ominaisuus 3
-### Ominaisuus 4
+Ominaisuus 1 -
+Ominaisuus 2 - mittarointi ohjelmisto (KakkeMeter)
+Ominaisuus 3
+ Ominaisuus 4
 
 -->
 
 ## [Use cases](Use-cases-home)
 
-### Most important use cases
-
-![](https://www.lucidchart.com/publicSegments/view/36a7d32e-0bdc-4b1c-92d1-ae74466a9064/image.png)
-
-<!--
-
-### Käyttötapaus 1
-
-   * [Asentaminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 2
-
-   * [Ohjelmiston päivitys mittarissa](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 3
-
-   * [Mittaustiedon luenta](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
--->
 
 ## Risks
 
@@ -300,9 +270,6 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 
 ### Functional requirements
-
-* Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
 
 ####Requirements for the service
 | Requirement ID | Description | Type | Section | Responsible | Priority |
@@ -352,7 +319,7 @@ Palvelun tuottamiseen tarvittavat "järjestelmätoimittajat" ovat sijoitettuna l
 
 ## Rough architecture of IOTCity service
 
-![](https://www.lucidchart.com/publicSegments/view/5b1efd00-84c3-4f33-8136-f0fd0be19dcd/image.png)
+![](images/overall3.png)
 
 <!--
 
@@ -460,3 +427,5 @@ Toiminnallisuudet ja toteuttamisjärjestys
   * etc..
 
 -->
+
+

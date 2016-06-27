@@ -319,7 +319,7 @@ Ominaisuus 3
 
 ## Rough architecture of IOTCity service
 
-![](https://www.lucidchart.com/publicSegments/view/5b1efd00-84c3-4f33-8136-f0fd0be19dcd/image.png)
+![](images/overall3.png)
 
 <!--
 
@@ -427,4 +427,5 @@ Toiminnallisuudet ja toteuttamisjärjestys
   * etc..
 
 -->
+
 
