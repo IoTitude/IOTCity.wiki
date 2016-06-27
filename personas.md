@@ -2,7 +2,7 @@
 
 # IOTCity service provider and developer
 
-![](http://student.labranet.jamk.fi/~H9142/cf2016/IoTinity_logos/IoTitude_logo_subtitle.png)
+![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
 
 IoTitude is IOTCity service developer and provider. Its goal is to provide high performance real time monitoring solutions to sewer and drain water networks.  
