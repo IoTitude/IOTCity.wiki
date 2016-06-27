@@ -1,4 +1,4 @@
-
+![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
 * Person in charge of this subsystem: Timo Saukonoja
 * Status (Accepted)
