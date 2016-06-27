@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
+
 # INSTAPP mobile application
 
 * Person responsible: Ruben Laube-Pohto
