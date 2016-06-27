@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
+
 # Alijärjestelmä (Sub System) - Verkkoratkaisut
 
 * Ominaisuuden vastuuhenkilö: Jarmo Viinikanoja
