@@ -397,9 +397,9 @@ Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.
 | [Rancher](subsystem-Rancher-ajoalusta) | P2 |
 | [SDN](subsystem-SDN-verkkoratkaisu) | P2 |
 
-P1 = Critical
-P2 = Essential
-P3 = Trivial, can be presented with mockpup
+P1 = Critical  
+P2 = Essential  
+P3 = Trivial, can be presented with mockpup  
 
 <!--
 
