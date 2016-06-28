@@ -17,7 +17,7 @@
 This document is a "living"-document, which is updated regularly. The structure can, and will be edited! The goal is to create a document which merges service design and software design together seamlessly.
 
 ## IOT CITY Service requirement specification
-Document version number 0.2 24.5.2016
+Document version number 0.3 28.6.2016
 
 ### Material classification
 
