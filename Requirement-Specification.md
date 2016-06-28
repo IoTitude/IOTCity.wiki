@@ -37,16 +37,17 @@ Goal of this Challenge is to gather interested students and organizations togeth
 
 ###Short product description and customer profile
 
-In short IOTCity service is reference implementation of the system, which is used to collect measurement data from fictional town district. Goal is to collect measurement data from sewer pipes.
+IOTCity service is a reference implementation of the system, which is used to collect measurement data from towns sewer pipes.  
+Example metrizable parameters include flow rate, waterlevel, electronicresistance and different alarm tiers.  
+The industry of the service is chosen arbitrarily by buyer of the project but the project still answers to real world problems.  
+The goal of the assignment is to introduce students to the problems of the IOT in as wide scope as possible.  
 
-Example metrizable parameters include flow rate, waterlevel and different alarm tiers. The industry of the service is chosen arbitrarily by buyer of the project but the project still answers to real world problems.
-The goal of the assignment is to introduce students to the problems of the IOT in as many fields as possible.
+Implementation of the service is based on compatibility of few already existing softwares and technologies.
 
-Implementation of the service is based on compatibility of few already existing software.
+Coarse goal is to create reference implementation of the IOT measurement system, which allows gathering of the measurement data from fictional town district and saving it to the database.  
+Intend is to visualize collected data and present it to be used in a control room like enviroment.
 
-Coarse goal is to create reference implementation of the IOT measurement system, which allows gathering of the measurement data from fictional town district and saving it to the database. Intend is to visualize collected data and present it to be used in a control room like enviroment.
-
-IOTCity service is proof of concept for a system that is capable of monitoring sewer network but the goal is to make system so scalable, that it can be used to monitor sewer system of a country.
+IOTCity service is proof of concept for a system that is capable of monitoring sewer network but the goal is to make system so scalable, that it can be used to monitor sewer system of a whole country.
 
 
 
@@ -68,11 +69,7 @@ Piippukatu 2, 40100 Jyväskylä
 
 Timetable is directional and will be changed over time.
 
-
   * Initial timetable for what will be done and when
-
-
-
 
 | Sprint | Start | End | | |
 |:-----|:-----|:-----|:-----|:-----|
@@ -117,7 +114,7 @@ Others
 
 ## Stakeholders map from the personas viewpoints
 
-![](https://www.lucidchart.com/publicSegments/view/07c5df59-2837-4014-b5f4-ffa5642505fb/image.png)
+![](images/IoTitude-stakesholdermap.png)
 
 
 
@@ -156,7 +153,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 
 ## Business Model Canvas of the service for the public service client
 
-![](http://labranet.jamk.fi/~H9142/cf2016/Business%20Model%20Canvas%20-%20Public%20service%20client%20-%20New%20Page.png)
+![](images/BMC-newiteration.png)
 
 
 ## Sectors of the IOTCity service
@@ -206,20 +203,6 @@ Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 * Blue Print-kuva ?
 -->
 
-## Most important subsystems/components/features
-
-<!--
-* Mittausohjelmiston jakelupalvelu
-* Luentajärjestelmä
-* SDN-verkko
-* Mittalaitteen hyväksyntä luentaan
-
-Ominaisuus 1 -
-Ominaisuus 2 - mittarointi ohjelmisto (KakkeMeter)
-Ominaisuus 3
- Ominaisuus 4
-
--->
 
 ## [Use cases](Use-cases-home)
 
@@ -262,6 +245,7 @@ Ominaisuus 3
 | [Mesos](sub-system-Mesos) |  |
 | [SimDatGen (SDG)](sub-system-simdatagen) |  |
 | [Dashboard](subsystem-Dashboard) |  |
+| [Portal](subsystem-Portal) |  |
 | [Instapp](subsystem-Instapp) |  |
 | [Metering unit](subsystem-metering-unit) |  |
 | [Rancher](subsystem-Rancher-ajoalusta) |  |
@@ -358,6 +342,7 @@ Ominaisuus 3
 
 ### Sequence Diagram
 
+!()[images/architecture/kamu-activation-sequence.png]
 <!--
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
@@ -399,17 +384,22 @@ Ominaisuus 3
 Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
-
-Toiminnallisuudet ja toteuttamisjärjestys
-
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
-
 -->
 ### Order of importance
+
+| Subsystem | Importance |
+|:-----|:-----|
+| [SimDatGen (SDG)](sub-system-simdatagen) | P1 |
+| [Dashboard](subsystem-Dashboard) | P3 |
+| [Portal](subsystem-Portal) | P2 |
+| [Instapp](subsystem-Instapp) | P2 |
+| [Metering unit](subsystem-metering-unit) | P1 |
+| [Rancher](subsystem-Rancher-ajoalusta) | P2 |
+| [SDN](subsystem-SDN-verkkoratkaisu) | P2 |
+
+P1 = Critical
+P2 = Essential
+P3 = Trivial, can be presented with mockpup
 
 <!--
 
