@@ -69,7 +69,12 @@ Piippukatu 2, 40100 Jyväskylä
 
 Timetable is directional and will be changed over time.
 
-  * Initial timetable for what will be done and when
+  * Initial timetable for whah9142@h9142:~/Documents/iotitude/IOTCity.wiki$ git status
+On branch master
+Your branch is up-to-date with 'origin/master'.
+
+nothing to commit, working directory clean
+t will be done and when
 
 | Sprint | Start | End | | |
 |:-----|:-----|:-----|:-----|:-----|
@@ -342,7 +347,7 @@ Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 ### Sequence Diagram
 
-!()[images/architecture/kamu-activation-sequence.png]
+![](images/architecture/kamu-activation-sequence.png)
 <!--
 
   * Sekvenssikuvalla on aika kätevä esittää muutakin
@@ -367,6 +372,7 @@ Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 ### Identified risks and test targets
 
 <!--
+Jaakko tekee
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
@@ -397,9 +403,9 @@ Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.
 | [Rancher](subsystem-Rancher-ajoalusta) | P2 |
 | [SDN](subsystem-SDN-verkkoratkaisu) | P2 |
 
-P1 = Critical
-P2 = Essential
-P3 = Trivial, can be presented with mockpup
+P1 = Critical  
+P2 = Essential  
+P3 = Trivial, can be presented with mockpup  
 
 <!--
 
@@ -408,14 +414,5 @@ P3 = Trivial, can be presented with mockpup
 
 -->
 
-## Standards and sources
-
-<!--
-
-  * ISTQB
-  * IPMA
-  * etc..
-
--->
 
 
