@@ -4,7 +4,14 @@
 
 <!-- ToC is not complete -Ruben -->
 [Introduction](#introduction)  
+Short product description and customer profile  
+Buyer  
+Vendor  
+Timetable  
+
 [Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)  
+Identified stakeholders  
+Personas related to service  
 [Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)  
 [General Customer Journey](#general-customer-journey)  
 [Service Domain areas](#service-domain-areas)  
@@ -123,7 +130,7 @@ Others
 
 
 
-## General Customer Journey
+### Customer Journey Map
 
 Field installer installs measuring device to sewer pipe. It collects following parameters:
 
