@@ -2,23 +2,35 @@
 
 ## Table of Contents
 
-<!-- ToC is not complete -Ruben -->
-[Introduction](#introduction)  
-Short product description and customer profile  
-Buyer  
-Vendor  
-Timetable  
+####[1. Introduction](#introduction)  
+[1.1 Short product description and customer profile](#short-product-description-and-customer-profile)
+[1.2 Buyer](#buyer)
+[1.3 Vendor](#vendor)
+[1.4 Timetable](#timetable)
+####[2. Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)
+[2.1 Identified stakeholders](#identified-stakeholders)
+[2.2 Personas related to service](#personas-related-to-service)
+####[3. Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)
+[3.1 Customer Journey Map from the viewpoint of the field installer](#customer-journey-map-from-the-viewpoint-of-the-field-installer)
+####[4. Service Domain areas](#service-domain-areas)
+####[5. Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)
+####[6. Sectors of the IOTCity service](#sectors-of-the-iotcity-service)
+####[7. Use cases](Use-cases-home)
+####[8. Risks](#risks)
+####[9. Requirements](#requirements)
+[9.1 Functional requirements](#functional-requirements)
+[9.1.1 Requirements for the service](#requirements-for-the-service)
+[9.1.2 Requirements for the mobile application](#requirements-for-the-mobile-application)
+[9.1.3 Requirements for the web application](#requirements-for-the-web-application)
+[9.2 Non-functional requirements](#non-functional-requirements)
+####[10. Rough architecture of IOTCity service](#rough-architecture-of-iotcity-service)
+[10.1 Sequence Diagram](#sequence-diagram)
+[10.2 Deployment diagram](#deployment-diagram)
+####[11. Risk based pre testing plan](#risk-based-pre-testing-plan)
+####[12. Publishing plan and order of importance](#publishing-plan-and-order-of-importance)
+[12.1 Roadmap for the IOTCity service components](#roadmap-for-the-iotcity-service-components)
+[12.2 Order of importance](#order-of-importance)
 
-[Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)  
-Identified stakeholders  
-Personas related to service  
-[Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)  
-[General Customer Journey](#general-customer-journey)  
-[Service Domain areas](#service-domain-areas)  
-[Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)  
-[Sectors of the IOTCity service](#sectors-of-the-iotcity-service)  
-[Risks](#risks)  
-[Requirements](#requirements)
 
 # About the document
 This document is a "living"-document, which is updated regularly. The structure can, and will be edited! The goal is to create a document which merges service design and software design together seamlessly.
@@ -130,7 +142,7 @@ Others
 
 
 
-### Customer Journey Map
+### Customer Journey Map from the viewpoint of the field installer
 
 Field installer installs measuring device to sewer pipe. It collects following parameters:
 
