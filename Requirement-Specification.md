@@ -131,12 +131,7 @@ Field installer installs measuring device to sewer pipe. It collects following p
 * Waterlevel
 * Electricity resistance
 
-More coming!
-<!--
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  Kuva seurantapalvelun toiminnasta
--->
+![](images/Customer-Journey-Map-FI.png)
 
 ## Service Domain areas
 
@@ -177,37 +172,6 @@ Service providers neede to serve IOTCity service are located in these rooms
 | SimDataGen-generator ||
 
 ![](https://www.lucidchart.com/publicSegments/view/f536f2d4-7456-4aa9-8660-6d43bee1d732/image.png)
-
-## Most important Customer Journey Maps from view point of the chosen customer profile
-
-<!--
-* Tarkennetaan kuvausta tehtävän mukaisesti ?
-* Mittarin asentaminen
-* Mittariluennan valtuuttaminen
-* Mittaustiedon kerääminen
-* Mittaustiedon analysointi
-* Mittaustiedon visualisointi
-* Mittarin ohjelmistopäivitys
-* Ison mittauksen tekeminen
--->
-<!--
-Asiakaspolku mittarin asennus [asentaja_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-
-Mittaustiedon kerääminen [asiakas_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
--->
-
 
 ## [Use cases](Use-cases-home)
 
@@ -322,28 +286,6 @@ Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 -->
 
-### Class proposal
-
-<!--
-
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
--->
-
-### Class Diagram
-
-<!--
-
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
--->
 
 ### Sequence Diagram
 
