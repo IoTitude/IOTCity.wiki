@@ -50,12 +50,20 @@ Thank you for the original creators!-->
 This chapter gives an overview of the design.
 -->
 
+
+
+
 ## The Purpose and coverage
 <!--
 Introducing the purpose of this document and giving answer to the following questions: Why it has been made? For what purpose it has been made for? Who is it made for?
 
 A list for all the things that are examined in the document; especially if the reader isn't used to reading design documents.
 -->
+
+This document contains technical documentation of the IOTCity service.
+
+
+Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
 
 ## Product and the environment
 <!--
