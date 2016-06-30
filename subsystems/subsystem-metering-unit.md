@@ -3,16 +3,30 @@
 * Person in charge of this subsystem: Timo Saukonoja
 * Status (Accepted)
 
-### Summary
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:1 flatten:0 bullets:0 updateOnSave:1 -->
 
-Kakke Meter Unit or KaMU is a modular sewer metering system that can be modified to perform variety of measurements related to sewer management. 
+1. [Description](#description)   
+2. [Use Cases](#use-cases)   
+3. [User Stories](#user-stories)   
+4. [Mock](#mock)   
+5. [Functional requirements](#functional-requirements)   
+6. [Non-functional requirements](#non-functional-requirements)   
+7. [Limitations](#limitations)   
+8. [To be noted in testing:](#to-be-noted-in-testing)   
+9. [Status/Timetable/Roadmap](#statustimetableroadmap)   
+
+<!-- /MDTOC -->
+
+# Description
+
+Kakke Meter Unit or KaMU is a modular sewer metering system that can be modified to perform variety of measurements related to sewer management.
 
 KaMU can be fitted with variety of sensors ranging from simple water level sensor to more complicated water flow sensors for your measuring and budget needs.
 
-KaMU uses Kakke1.0 software to provide an IOT based solution of todays technology. 
+KaMU uses Kakke1.0 software to provide an IOT based solution of todays technology.
 
 
-### Use Cases 
+# Use Cases
 
 These use cases can be used for approval test.
 
@@ -21,7 +35,7 @@ These use cases can be used for approval test.
 * [Office Installer - Update meters](Update-measurement-meters)
 
 
-### User Stories
+# User Stories
 
 * _As Field installer I want to be able check if I have the right meter on the right site_
 * _As Field installer I want to be able to make fast and easy placement on measuring site_
@@ -34,14 +48,14 @@ These use cases can be used for approval test.
 * _As Office installer I want to be able to see if the measuring unit is collecting data_
 
 
-### Mock
+# Mock
 
 KaMU will use a single led to produce information about the state of the connection.
 ![](http://www.instructables.com/files/orig/FTV/ZP2J/IIYWUY07/FTVZP2JIIYWUY07.jpg)
 ![](http://www.modmypi.com/image/data/tutorials/new-modmypi-raspberry-pi-case/Case_1.jpg)
 
 
-### Functional requirements
+# Functional requirements
 
 * Measuring units come pre-installed from the provider
 * Measuring units have a unique QR-code
@@ -58,28 +72,27 @@ KaMU will use a single led to produce information about the state of the connect
 
 
 
-### Non-functional requirements
+# Non-functional requirements
 
 * Single measuring unit cannot cost more than 100€.
 * Measuring unit cannot be more than 15 cm wide, 15 cm tall and 8 cm thick.
 
 
-### Limitations
+# Limitations
 
-* 
-
-
-### To be noted in testing:
-
-* 
-* 
+*
 
 
-### Status/Timetable/Roadmap
+# To be noted in testing:
+
+*
+*
+
+
+# Status/Timetable/Roadmap
 
 ![](http://i.imgur.com/TM6azXy.png)
 
 | Status | |
 |:----:|:----:|
 | Hyväksytty/ Hylätty | - |
-

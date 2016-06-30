@@ -1,36 +1,41 @@
 ![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
-## Table of Contents
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:1 flatten:0 bullets:0 updateOnSave:1 -->
 
-####[1. Introduction](#introduction)
-[1.1 Short product description and customer profile](#short-product-description-and-customer-profile)  
-[1.2 Buyer](#buyer)  
-[1.3 Vendor](#vendor)  
-[1.4 Timetable](#timetable)  
-####[2. Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)
-[2.1 Identified stakeholders](#identified-stakeholders)  
-[2.2 Personas related to service](#personas-related-to-service)  
-####[3. Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)
-[3.1 Customer Journey Map from the viewpoint of the field installer](#customer-journey-map-from-the-viewpoint-of-the-field-installer)  
-####[4. Service Domain areas](#service-domain-areas)
-####[5. Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)
-####[6. Sectors of the IOTCity service](#sectors-of-the-iotcity-service)
-####[7. Use cases](Use-cases-home)
-####[8. Risks](#risks)
-####[9. Requirements](#requirements)
-[9.1 Functional requirements](#functional-requirements)  
-[9.1.1 Requirements for the service](#requirements-for-the-service)  
-[9.1.2 Requirements for the mobile application](#requirements-for-the-mobile-application)  
-[9.1.3 Requirements for the web application](#requirements-for-the-web-application)  
-[9.2 Non-functional requirements](#non-functional-requirements)  
-####[10. Rough architecture of IOTCity service](#rough-architecture-of-iotcity-service)
-[10.1 Sequence Diagram](#sequence-diagram)  
-[10.2 Deployment diagram](#deployment-diagram)  
-####[11. Risk based pre testing plan](#risk-based-pre-testing-plan)
-####[12. Publishing plan and order of importance](#publishing-plan-and-order-of-importance)
-[12.1 Roadmap for the IOTCity service components](#roadmap-for-the-iotcity-service-components)  
-[12.2 Order of importance](#order-of-importance)  
+1. [About the document](#about-the-document)   
+&emsp;1.1. [IOT CITY Service requirement specification](#iot-city-service-requirement-specification)   
+&emsp;&emsp;1.1.1. [Material classification](#material-classification)   
+&emsp;&emsp;1.1.2. [Permission](#permission)   
+2. [Introduction](#introduction)   
+&emsp;2.1. [Buyer](#buyer)   
+&emsp;2.2. [Vendor](#vendor)   
+&emsp;2.3. [Timetable](#timetable)   
+3. [Identified stakeholders and customers to the service/software](#identified-stakeholders-and-customers-to-the-servicesoftware)   
+&emsp;3.1. [Identified stakeholders](#identified-stakeholders)   
+&emsp;3.2. [Personas related to service](#personas-related-to-service)   
+&emsp;3.3. [Stakeholders map from the personas viewpoints](#stakeholders-map-from-the-personas-viewpoints)   
+&emsp;3.4. [Customer Journey Map from the viewpoint of the field installer](#customer-journey-map-from-the-viewpoint-of-the-field-installer)   
+4. [Service Domain areas](#service-domain-areas)   
+&emsp;4.1. [Business Model Canvas of the service for the public service client](#business-model-canvas-of-the-service-for-the-public-service-client)   
+&emsp;4.2. [Sectors of the IOTCity service](#sectors-of-the-iotcity-service)   
+5. [[Use cases](Use-cases-home)](#use-casesuse-cases-home)   
+6. [Risks](#risks)   
+7. [Requirements](#requirements)   
+&emsp;7.1. [Functional requirements](#functional-requirements)   
+&emsp;&emsp;7.1.1. [Requirements for the service](#requirements-for-the-service)   
+&emsp;&emsp;7.1.2. [Requirements for the mobile application](#requirements-for-the-mobile-application)   
+&emsp;&emsp;7.1.3. [Requirements for the web application](#requirements-for-the-web-application)   
+&emsp;7.2. [Non-functional requirements](#non-functional-requirements)   
+8. [Rough architecture of IOTCity service](#rough-architecture-of-iotcity-service)   
+&emsp;8.1. [Sequence Diagram](#sequence-diagram)   
+&emsp;8.2. [Deployment diagram](#deployment-diagram)   
+9. [Risk based pre testing plan](#risk-based-pre-testing-plan)   
+&emsp;&emsp;9.0.1. [Identified risks and test targets](#identified-risks-and-test-targets)   
+10. [Publishing plan and order of importance](#publishing-plan-and-order-of-importance)   
+&emsp;10.1. [Roadmap for the IOTCity service components](#roadmap-for-the-iotcity-service-components)   
+&emsp;10.2. [Order of importance](#order-of-importance)   
 
+<!-- /MDTOC -->
 
 # About the document
 This document is a "living"-document, which is updated regularly. The structure can, and will be edited! The goal is to create a document which merges service design and software design together seamlessly.
@@ -46,7 +51,7 @@ Public
 
 * Public (Idea: Marko "NarsuMan" Rintamäki 2016)
 
-## Introduction
+# Introduction
 
 This document contains all required info for the execution of the IoT Challenge.
 IoT Challenge is given to the Challenge Factory 2016 team and is carried out in summer 2016.
@@ -54,7 +59,7 @@ You can read more about Challenge Factory [here](https://github.com/JAMK-IT/chal
 
 Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
 
-###Short product description and customer profile
+##Short product description and customer profile
 
 IOTCity service is a reference implementation of the system, which is used to collect measurement data from towns sewer pipes.  
 Example metrizable parameters include flow rate, waterlevel, electronicresistance and different alarm tiers.  
@@ -70,7 +75,7 @@ IOTCity service is proof of concept for a system that is capable of monitoring s
 
 
 
-### Buyer
+## Buyer
 
 Buyer to this reference service is Marko "NarsuMan" Rintamäki from JAMK in partership with N4S and Cyber Trust research programs.
 
@@ -79,12 +84,12 @@ Marko.Rintamaki@jamk.fi
 Piippukatu 2, 40100 Jyväskylä Room D555
 (ask if Narsu wants his phonenumber here)
 
-### Vendor
+## Vendor
 
 JAMK Challenge Factory 2016
 Piippukatu 2, 40100 Jyväskylä
 
-### Timetable
+## Timetable
 
 Timetable is directional and will be changed over time.
 
@@ -104,10 +109,10 @@ t will be done and when
 | Finish  | 29.7.2016 |  | P1 |
 
 
-## Identified stakeholders and customers to the service/software
+# Identified stakeholders and customers to the service/software
 
 
-### Identified stakeholders
+## Identified stakeholders
 
 * JAMK software-, network-, media- ja cybertechnology sectors
 * Digia
@@ -117,7 +122,7 @@ t will be done and when
 * Challenge Factory 2016-group
 * Other companies from this field
 
-### Personas related to service
+## Personas related to service
 
 Identified personas, which are created to help develop service
 
@@ -142,7 +147,7 @@ Others
 
 
 
-### Customer Journey Map from the viewpoint of the field installer
+## Customer Journey Map from the viewpoint of the field installer
 
 Field installer installs measuring device to sewer pipe. It collects following parameters:
 
@@ -152,7 +157,7 @@ Field installer installs measuring device to sewer pipe. It collects following p
 
 ![](images/Customer-Journey-Map-FI.png)
 
-## Service Domain areas
+# Service Domain areas
 
 IOTCity Service is consists of service itself and its sub systems.
 Providers of subsystems  (19.5.2016 ) are:
@@ -192,10 +197,10 @@ Service providers neede to serve IOTCity service are located in these rooms
 
 ![](https://www.lucidchart.com/publicSegments/view/f536f2d4-7456-4aa9-8660-6d43bee1d732/image.png)
 
-## [Use cases](Use-cases-home)
+# [Use cases](Use-cases-home)
 
 
-## Risks
+# Risks
 
 | RISK ID |	DESCRIPTION | CONSEQUENCES | (S)EVERITY | (P)ROBABILITY | WHO'S RESPONSIBLE? | SOLUTION |
 |:----|:----|:----|:----|:----|:----|:----|:----|
@@ -224,11 +229,11 @@ Service providers neede to serve IOTCity service are located in these rooms
 | P2 | 50 / 60 |
 | P3 | Not very likely |
 
-## Requirements
+# Requirements
 
 ###Subsystem Requirements
 
-| Name | Status | 
+| Name | Status |
 |:-----|:-----|
 | [Mesos](sub-system-Mesos) |  |
 | [SimDatGen (SDG)](sub-system-simdatagen) |  |
@@ -241,16 +246,16 @@ Service providers neede to serve IOTCity service are located in these rooms
 | [MitSim](subsysten-MitSim-mittarisimulaattori) |  |
 
 
-### Functional requirements
+## Functional requirements
 
-####Requirements for the service
+### Requirements for the service
 | Requirement ID | Description | Type | Section | Responsible | Priority |
 |:-----|:-----|:-----|:-----|:-----|:-----|
 |YVS0001| The service has to have a public API and API documentation. |  |  |  |  |
 
 <hr>
 
-####Requirements for the mobile application
+### Requirements for the mobile application
 | Requirement ID | Description | Type | Section | Responsible | Priority |
 |:-----|:-----|:-----|:-----|:-----|:-----|
 |YVM0001| The mobile application has to work on Android 4.x and newer. | Technical | Mobile application |  | P1 |
@@ -259,7 +264,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 
 <hr>
 
-####Requirements for the web application
+### Requirements for the web application
 | Requirement ID | Description | Type | Section | Responsible | Priority |
 |:-----|:-----|:-----|:-----|:-----|:-----|
 |YVW0001| Service web page has to work on most new web browsers. | Technical | Web page |  | P1 |
@@ -275,7 +280,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 |YVW0011| Installer view of the service web page has to have a function to send work assignments. |  | Web page |  |  |
 <hr>
 
-### Non-functional requirements
+## Non-functional requirements
 
 | Requirement ID | Description | Type | Section | Responsible | Priority |
 |:-----|:-----|:-----|:-----|:-----|:-----|
@@ -289,7 +294,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 
 
 
-## Rough architecture of IOTCity service
+# Rough architecture of IOTCity service
 
 ![](images/overall3.png)
 
@@ -306,7 +311,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 -->
 
 
-### Sequence Diagram
+## Sequence Diagram
 
 ![](images/architecture/kamu-activation-sequence.png)
 <!--
@@ -317,7 +322,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 
 -->
 
-### Deployment diagram
+## Deployment diagram
 
 <!--
 
@@ -328,7 +333,7 @@ Service providers neede to serve IOTCity service are located in these rooms
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 -->
 
-## Risk based pre testing plan
+# Risk based pre testing plan
 
 ### Identified risks and test targets
 
@@ -341,9 +346,9 @@ Jaakko tekee
 -->
 
 
-##  Publishing plan and order of importance
+#  Publishing plan and order of importance
 
-### Roadmap for the IOTCity service components
+## Roadmap for the IOTCity service components
 ![Roadmap for the IOTCity service components](images/IOTCity-Roadmap_transparent.png)
 
 <!--
@@ -352,7 +357,7 @@ Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wi
 Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
 -->
-### Order of importance
+## Order of importance
 
 | Subsystem | Importance |
 |:-----|:-----|
@@ -368,12 +373,5 @@ P1 = Critical
 P2 = Essential  
 P3 = Trivial, can be presented with mockpup  
 
-<!--
 
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
--->
-
-
-
+[Back to top](#)  

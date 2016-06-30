@@ -1,14 +1,35 @@
 ![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
-* Person in charge of the feature: 
+* Person in charge of the feature:
 * Status (Approved/Denied)
 
-### Description
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:1 flatten:1 bullets:0 updateOnSave:1 -->
+
+1. [Description](#description)   
+2. [Status and release map](#status-and-release-map)   
+2.1. [Release plan](#release-plan)   
+2.1.1. [Release plan for Dashboard 0.1](#release-plan-for-dashboard-01)   
+2.1.2. [Release plan for Dashboard 0.2](#release-plan-for-dashboard-02)   
+2.1.3. [Release plan for Dashboard 0.3](#release-plan-for-dashboard-03)   
+3. [Use Cases](#use-cases)   
+4. [User Stories](#user-stories)   
+5. [View Mockup](#view-mockup)   
+6. [Functional Requirements](#functional-requirements)   
+7. [Non-Functional Requirements](#non-functional-requirements)   
+8. [Definitions](#definitions)   
+8.1. [User groups and permissions](#user-groups-and-permissions)   
+8.1.1. [Resident](#resident)   
+9. [Testing Notes](#testing-notes)   
+
+<!-- /MDTOC -->
+
+
+# Description
 
 Dashboard in an overview of the components of the system. It allows user too get crasp of the current status of the backend, condition of the meters and measurements in one view.
 Dashboard customizes to the needs of the different usergroups.
 
-### Status and release map
+# Status and release map
 
 | Status | Step |
 |:----|:----|
@@ -20,32 +41,32 @@ Dashboard customizes to the needs of the different usergroups.
 | Accepted | Styles |
 | Accepted | Data visualization |
 
-##Release plan
+## Release plan
 
-###Release plan for Dashboard 0.1
-| Feature | Status | 
+### Release plan for Dashboard 0.1
+| Feature | Status |
 |:----|:----:|
 |Wireframe views| - |
 |Map integration| - |
 
-###Release plan for Dashboard 0.2
+### Release plan for Dashboard 0.2
 
-| Feature | Status | 
+| Feature | Status |
 |:----|:----:|
 |Database connection| - |
 |Kaa integration| - |
 |Data visualization tests| - |
 
-###Release plan for Dashboard 0.3
+### Release plan for Dashboard 0.3
 
-| Feature | Status | 
+| Feature | Status |
 |:----|:----:|
 |Styles| - |
 |Data visualization| - |
 |Message system| - |
 
 
-### Use Cases
+# Use Cases
 
 <!--
 * [Office Installer: Receive work assignments](Receive-work-assignments)
@@ -58,7 +79,7 @@ Dashboard customizes to the needs of the different usergroups.
 * [Resident: Overview the sewer network](Overview-the-sewer-network)
 
 
-### User Stories
+# User Stories
 <!--
 * As Office Installer I would like to see general overview of the system
 * As Office Installer I would like to see issued tickets on general overview to be able to process them faster
@@ -73,7 +94,7 @@ Dashboard customizes to the needs of the different usergroups.
 -->
 * As a Resident I would like to get overview of the sewer network functionality on my neighbourhood
 
-### View Mockup
+# View Mockup
 
 [Mockup of the application for the Citizen](http://ninjamock.com/s/BG5DD)  
 [Interaction demo of the application for the Citizen](https://www.dropbox.com/s/3i517co1jcqqi7h/dashboard_demo_uusi.mp4?dl=0)
@@ -103,7 +124,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 -->
 
 
-### Functional Requirements
+# Functional Requirements
 
 * Dashboard is available as a website for user _(supported browsers in [Technical Documentation]())_
 * Different usergroups have different views of the Dashboard _(Usergroups listed in [Definitions](#definitions))_
@@ -112,23 +133,23 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
  * General overview of the sewer network on map
  * Some essential data mined from measurement meters data (average water level etc?)
 
-### Non-Functional Requirements
+# Non-Functional Requirements
 
 * Dashboard must be easy to use and provided language its user understands
+* Portal inherits its visual appearance from IOTCity Style Guide
 
-### Definitions
+# Definitions
 
-#### User groups and permissions
+## User groups and permissions
 
-##### Resident
+### Resident
 
 * No login required
 * General view
 * Search basic information based on address (average water level etc?)
 * essential data mined from measurement meters data (average water level etc?)
 
-### Testing Notes
+# Testing Notes
 
 * User feedback should be taken into account as early as possible.
 * There will be automated tests ([example](test-verify-metering-unit-activation))
-

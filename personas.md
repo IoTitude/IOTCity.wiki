@@ -1,6 +1,27 @@
-## IOTCity stakesholders and personas:
+## IOTCity stakesholders and personas
 
-# IOTCity service provider and developer
+<!-- MDTOC maxdepth:1 firsth1:1 numbering:1 flatten:0 bullets:0 updateOnSave:1 -->
+
+1. [IOTCity service provider and developer iOtITUDE](#iotcity-service-provider-and-developer-iotitude)   
+2. [Network operator Overflow](#network-operator-overflow)   
+3. [Cloud infra provider Kumos](#cloud-infra-provider-kumos)   
+4. [Tester 1](#tester-1)   
+5. [First tier customer servicer 1](#first-tier-customer-servicer-1)   
+6. [Viranomainen 1](#viranomainen-1)   
+7. [Resident 1](#resident-1)   
+8. [Resident 2](#resident-2)   
+9. [Resident 3](#resident-3)   
+10. [Office Installer](#office-installer)   
+11. [Field installer](#field-installer)   
+12. [System Administrator](#system-administrator)   
+13. [Activist](#activist)   
+14. [Environment official](#environment-official)   
+15. [Threat](#threat)   
+16. [Sijoittaja](#sijoittaja)   
+
+<!-- /MDTOC -->
+
+# IOTCity service provider and developer iOtITUDE
 
 ![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
@@ -9,7 +30,7 @@ IoTitude is IOTCity service developer and provider. Its goal is to provide high 
 
 Company buys network and cloud solutions from other companies to provide ultimate performance.alvelut.
 
-#Network operator Overflow 
+# Network operator Overflow
 
 ![](https://overflowjamk.github.io/images/overflow_logo_nega.png)
 
@@ -38,7 +59,7 @@ Cloud infra is physically located in room D421.
 ### Values
 
   * There is a bug and I will find it!!
-   
+
 ### Group/Segment:
 
   * Worker on the IoTitude
@@ -58,7 +79,7 @@ Just ask!
   * Heidi Havunen
   * Heidi is 30 years old customer serice worker.
 
-### Values 
+### Values
 
   * Tolerant and believes that there is good will in every person even if wor in customer service sometimes can unhinge her beliefs.
   * Thinks that raging customers are only misunderstood souls.
@@ -66,7 +87,7 @@ Just ask!
 ### Group/Segment:
 
   *  Works on outsourced customer service call center.
-   
+
 
 ### Tools and equipment
 
@@ -83,7 +104,7 @@ Simo Selin
 Simo is 55 years old master of political sciences. He works as expert specialist to Valvira on environment safety and hygiene. Simo lives in the city and enjoys evening strolls on the park and attending classical conserts with his lovely wife.  
 He is a bit animal rights activists.  
 Simo is higly interested in regional government and changes on government.  
-Simo has purebred Asian elkdog Kalle and miniature schnauzer Köntsä. 
+Simo has purebred Asian elkdog Kalle and miniature schnauzer Köntsä.
 
 ### Values  
 
@@ -122,7 +143,7 @@ Resident of the city, which uses IOTCity
 ### Tools and equipment
 
   * PC
-  * Smartphone 
+  * Smartphone
 
 # Resident 2
 
@@ -136,10 +157,10 @@ Resident of the city, which uses IOTCity
 ### Group/segment:
 
 Resident of the city, which uses IOTCity
- 
+
 ### Values
 
-If I want something I want it now! 
+If I want something I want it now!
 
 ### Equipments:
 
@@ -157,7 +178,7 @@ Mobile phone with large screen and short battery life.
 ### Group/segment:
 
 Resident of the city, which uses IOTCity
- 
+
 ### Values
 
 Knowledge is more than equivalent to force.  
@@ -171,7 +192,7 @@ Knowledge is more than equivalent to force.
 ![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
 
   * Jarno Purnu
-  * Jarno is 28 years old BBA. 
+  * Jarno is 28 years old BBA.
   * Graduated from JAMK just a gouple years ago. He has been B2B project sales person on wasterycling company, but was hired recently to take responsibilities on IOTCity KaMU meters maintanence
   * Likes to try out different sports.
   * Lives in Muurame in rowh house with his three domestic shorthair cats Vamppi, Skepa and Jarna.
@@ -225,7 +246,7 @@ All working loud and clear!
 
 
 * Maija Laatikka
-* 34 years old 
+* 34 years old
 * Administrator of the IOTCity live status service
 * Maija lives in Jyväskylä
 * Hobbies include riverdance, wine making and blog about wine making
@@ -266,7 +287,7 @@ Environment activist
 
 ### Persona
 
-* Mauri Loikkanen 
+* Mauri Loikkanen
 * 49 years old.
 * Studies psycholog
 * Mauri composes raports about city enviroment to citys website
@@ -283,7 +304,7 @@ Accurate data is everyones priviledge
 
 # Threat
 
-### Marko "rascalboy26" Rempola 
+### Marko "rascalboy26" Rempola
 
 ![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
 
@@ -308,7 +329,7 @@ Marko uses ipad, which is always next to his bed
 
 ![](https://openclipart.org/image/300px/svg_to_png/161707/womanshappyface.png&disposition=attachment)
 
-### Investor 
+### Investor
 
 * Eliisa Awardson
 * 85 years old

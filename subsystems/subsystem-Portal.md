@@ -1,54 +1,72 @@
 ![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
-* Person in charge of the feature: 
+* Person in charge of the feature:
 * Status (Approved/Denied)
 
-### Description
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:1 flatten:0 bullets:0 updateOnSave:1 -->
+
+1. [Description](#description)   
+2. [Status and release map](#status-and-release-map)   
+3. [Use Cases](#use-cases)   
+4. [User Stories](#user-stories)   
+5. [View Mockup](#view-mockup)   
+6. [Functional Requirements](#functional-requirements)   
+7. [Non-Functional Requirements](#non-functional-requirements)   
+8. [Definitions](#definitions)   
+&emsp;8.1. [User groups and permissions](#user-groups-and-permissions)   
+&emsp;&emsp;8.1.1. [Environment Official](#environment-official)   
+&emsp;&emsp;8.1.2. [Office Installer](#office-installer)   
+&emsp;&emsp;8.1.3. [Service Administrator](#service-administrator)   
+9. [Testing Notes](#testing-notes)   
+
+<!-- /MDTOC -->
+
+# Description
 
 Portal is an overview and maintanence tool of the components of the system. It allows user too get crasp of the current status of the backend, condition of the meters and measurements in one view.
 Portal customizes to the needs of the different usergroups.
 
-### Status and release map
+# Status and release map
 
 | Status | Step |
 |:----|:----|
 | Accepted | Wireframe views |
 | Accepted | Map integration |
 | Accepted | Login system |
-| Accepted | Database connection | 
-| Accepted | Kaa integration | 
-| Denied | Ticket system | 
-| Accepted | Styles | 
+| Accepted | Database connection |
+| Accepted | Kaa integration |
+| Denied | Ticket system |
+| Accepted | Styles |
 | Accepted | Data visualization |
 | Accepted | Message system |
 
 
 ##Release plan
 
-###Release plan for Portal 0.1
-| Feature | Status | 
+#Release plan for Portal 0.1
+| Feature | Status |
 |:----|:----:|
 |Wireframe views| - |
 |Map integration| - |
 |Login system| - |
 
-###Release plan for Portal 0.2
+#Release plan for Portal 0.2
 
-| Feature | Status | 
+| Feature | Status |
 |:----|:----:|
 |Database connection| - |
 |Kaa integration| - |
 |Data visualization tests| - |
 
-###Release plan for Portal 0.3
+#Release plan for Portal 0.3
 
-| Feature | Status | 
+| Feature | Status |
 |:----|:----:|
 |Styles| - |
 |Data visualization| - |
 |Message system| - |
 
-### Use Cases
+# Use Cases
 
 * [Office Installer: Receive work assignments](Receive-work-assignments)
 * [Office Installer: Update and configure measurement meters](Update-measurement-meters)
@@ -58,7 +76,7 @@ Portal customizes to the needs of the different usergroups.
 * [Service administrator: Distribute information to users](Distribute-information-to-users)
 * [Service administrator: List malfunctioned devices](List-malfunctioned-devices)
 
-### User Stories
+# User Stories
 
 * As Office Installer I would like to see general overview of the system
 * As Office Installer I would like to see issued tickets on general overview to be able to process them faster
@@ -71,7 +89,7 @@ Portal customizes to the needs of the different usergroups.
 * As a Service adminstrator I would like to distribute information to users as easy as possible
 * As a Service adminstrator I would like to list malfunctioned devices
 
-### View Mockup
+# View Mockup
 
 [Mockup of the application for the Citizen](https://ninjamock.com/s/VJ8TD)  
 <!--
@@ -100,7 +118,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 -->
 
 
-### Functional Requirements
+# Functional Requirements
 
 * Portal is available as a website for user (supported browsers in Technical Documentation)
 * Different usergroups have different views of the Portal (Usergroups listed in Definitions)
@@ -112,53 +130,53 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
  * List of all KaMUs and ability to:
 	  * Add
 	  * Delete
-	  * Update 
+	  * Update
 	  * Boot
-	  * 
+	  *
 
 
-### Non-Functional Requirements
+# Non-Functional Requirements
 
 * Portal must be easy to use and provided language its user understands
+* Portal inherits its visual appearance from IOTCity Style Guide
 
-### Definitions
+# Definitions
 
-#### User groups and permissions
+## User groups and permissions
 
-##### Environment Official
+### Environment Official
 
 * Login required
 * General overview
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
+* Documentation to API
 * Access key to API
 
-##### Office Installer
+### Office Installer
 
 * Login required
 * General overview
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
+* Documentation to API
 * Access key to API
 * Message area with available updates, alerts about meters or system and alerts about unusual measurement data
 * List of all devices and their status
 * Ability to update meters
 * View to read full information about tickets
 
-##### Service Administrator
+### Service Administrator
 
 * Login required
 * General overview
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API 
+* Documentation to API
 * Access key to API
 * Message area with available updates, alerts about meters or system and alerts about unusual measurement data
 * List of all devices and their status
 * View to make and send tickets
 
 
-### Testing Notes
+# Testing Notes
 
 * User feedback should be taken into account as early as possible.
 * There will be automated tests ([example](test-verify-metering-unit-activation))
-
