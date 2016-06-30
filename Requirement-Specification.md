@@ -374,10 +374,6 @@ Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.
 P1 = Critical  
 P2 = Essential  
 P3 = Trivial, can be presented with mockpup  
+ 
 
-
-<<<<<<< HEAD
-[Back to top](#)  
-=======
-[Back to top](#)  
->>>>>>> c5cbf3820c12b61309c3b80edb015ff08aa9d82f
+[Back to top](#)
