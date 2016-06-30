@@ -35,9 +35,9 @@ Thank you for the original creators!-->
 &emsp;&emsp;4.1.4. [Implementation of the module](#implementation-of-the-module)   
 &emsp;&emsp;4.1.5. [Error handling](#error-handling)   
 &emsp;4.2. [Prefabricated parts and special technical solutions](#prefabricated-parts-and-special-technical-solutions)   
-&emsp;4.3. [Abandoned implementation options](#abandoned-implementation-options)   
-&emsp;4.4. [Thoughts of follow-up development](#thoughts-of-follow-up-development)   
-&emsp;4.5. [Additionally: open thoughts](#additionally-open-thoughts)   
+5. [Abandoned implementation options](#abandoned-implementation-options)   
+6. [Thoughts of follow-up development](#thoughts-of-follow-up-development)   
+7. [Additionally: open thoughts](#additionally-open-thoughts)   
 
 <!-- /MDTOC -->
 
@@ -84,7 +84,6 @@ e.g database or user interface design could've been separated as an own document
 <!--
 Overview of the document's structure, content and organizing; what each chapter is about. This is important especially if the reader isn't used to reading design documents.  Whether the first chapter is, in its entirety, in the same page as this section (1.5 Document overview) or it is very short, it needs no mention in this section. Instead you can start from chapter 2. Each chapter's content should give more insight about the subject than the chapter's entry in the table of contents. All possible supplements are illustrated here, e.g supplements 1-4 contain system's main class diagrams.
 -->
-<hr>
 
 # System overview
 <!--
@@ -122,7 +121,6 @@ Mentioning the essential preconditions. They are often demands of the client. Th
 If any methods (design methods, depiction styles, documentation models etc.) are used against agreements or standards, they are mentioned. Describing possible pre-made parts and their naming conventions (a reference to supplement or documentation, if necessary). Any directives, authority orders or guidelines are mentioned if they affect the designing.
 Here they can be mentioned by name and in section 1.5 their source in full detail. If necessary it should be also mentioned whether the project documentation is confidential or not. Sharing, storing, deleting of old versions etc. are things related to confidentiality.
 -->
-<hr>
 
 # Description of the architecture
 <!--
@@ -192,7 +190,7 @@ grouping of error messages (seriousness, user or system)
 
 error message texts. Execution in abnormal situations belongs to the definition document, but in should be taken into consideration at the latest in the design phase. E.g how the system acts during power shortage: "does it stand up itself" or "does it get stuck"
 -->
-<hr>
+
 # Module/Class/Process-descriptions
 <!--
 This chapter's chapter structure is designed to fit the program's architecture: If one-dimensional division is enough, the portrayed method should be used (4.1 Module X, 4.2 Module Y...). If the program is divided e.g in packages, which contain several classes, it is recommended to make an own section for each package, whose subsection each class is described.
@@ -237,7 +235,7 @@ Whether the module is complex, you can use pseudo code, activity charts etc. A s
 <!--
 Description of the handling of errors and exceptions on a modular level.
 -->
-<hr>
+
 ## Prefabricated parts and special technical solutions
 <!--
 In the event that there are prefabricated parts or so called external component, the following is reported:
@@ -254,20 +252,20 @@ maintenance
 flexibility
 portability or mobility. Especially if some special or deviating method to do something. Tools that are being used for the implementation can also be mentioned here, in the event that is really relevant to mention already in this (design) stage (rare and not recommended, e.g B-translator's version 2.77 which supports D-library 4.56). Project plan should have accurate information in regards of the tools. For example whether the program can recover automatically after a power outage or from operating system "crashing"?
 -->
-<hr>
-## Abandoned implementation options
+
+# Abandoned implementation options
 <!--
 Thought but abandoned execution options are recommended to document with justifications to some chapter or section with dates. Then the next reader of the document can see the alternative solutions that have been thought of. Also if you are going to read the design document later it can be hard to recall what things had been thought of when creating the system.
 
 In the conclusion of the project, the abandoned implementation options are gathered.
 -->
-<hr>
-## Thoughts of follow-up development
+
+# Thoughts of follow-up development
 <!--
 Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
 -->
-<hr>
-## Additionally: open thoughts
+
+# Additionally: open thoughts
 
 <!--
 This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->

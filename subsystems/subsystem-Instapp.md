@@ -16,6 +16,8 @@
 
 <!-- /MDTOC -->
 
+<hr>
+
 # Description
 
 The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application to inform IOTCity service that a metering unit has been installed and that it's enabled for reading.

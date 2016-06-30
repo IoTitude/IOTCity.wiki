@@ -17,6 +17,8 @@
 
 <!-- /MDTOC -->
 
+<hr>
+
 # Description
 
 Kakke Meter Unit or KaMU is a modular sewer metering system that can be modified to perform variety of measurements related to sewer management.

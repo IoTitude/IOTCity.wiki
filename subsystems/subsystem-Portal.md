@@ -21,6 +21,8 @@
 
 <!-- /MDTOC -->
 
+<hr>
+
 # Description
 
 Portal is an overview and maintanence tool of the components of the system. It allows user too get crasp of the current status of the backend, condition of the meters and measurements in one view.
