@@ -70,13 +70,18 @@ Portal customizes to the needs of the different usergroups.
 
 # Use Cases
 
-* [Office Installer: Receive work assignments](Receive-work-assignments)
+## Accepted use cases
+
 * [Office Installer: Update and configure measurement meters](Update-measurement-meters)
 * [Office Installer: Get detailed overview](Get-detailed-overview-office)
 * [Service administrator: Get detailed overview](Get-detailed-overview)
 * [Service administrator: Make service requests / tickets](Make-service-requests)
 * [Service administrator: Distribute information to users](Distribute-information-to-users)
 * [Service administrator: List malfunctioned devices](List-malfunctioned-devices)
+
+## Declined use Cases
+
+* [Office Installer: Receive work assignments](Receive-work-assignments)
 
 # User Stories
 

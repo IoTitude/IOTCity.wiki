@@ -25,3 +25,10 @@
 | | Service administrator | Make service requests / tickets |  | [link](Make-service-requests) |
 | | Service administrator | Distribute information to users |  | [link](Distribute-information-to-users)  |
 | | Service administrator | List malfunctioned devices |  | [link](List-malfunctioned-devices) |
+
+
+## Not yet decided
+
+| Priority| User | Use case | Status | Link |
+| :-: | :-: | :-: | :-: | :-: |
+| | System administrator | Overview backend and system components |  | [link](Overview-backend) |
