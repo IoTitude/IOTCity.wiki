@@ -74,31 +74,35 @@ Portal customizes to the needs of the different usergroups.
 
 * [Office Installer: Update and configure measurement meters](Update-measurement-meters)
 * [Office Installer: Get detailed overview](Get-detailed-overview-office)
+* [Service administrator: Overview backend and system components](Overview-backend)
+
+## Declined use Cases
+
+* [Office Installer: Receive work assignments](Receive-work-assignments)
 * [Service administrator: Get detailed overview](Get-detailed-overview)
 * [Service administrator: Make service requests / tickets](Make-service-requests)
 * [Service administrator: Distribute information to users](Distribute-information-to-users)
 * [Service administrator: List malfunctioned devices](List-malfunctioned-devices)
 
-## Declined use Cases
-
-* [Office Installer: Receive work assignments](Receive-work-assignments)
-
 # User Stories
 
 * As Office Installer I would like to see general overview of the system
-* As Office Installer I would like to see issued tickets on general overview to be able to process them faster
-*  As Office Installer I would like to see meters, that are in undesiriable status to get them back online
+*  As Office Installer I would like to see meters, that are in non working state to get them up and running again
 *  As Office Installer I would like to see if there are new updates available for measurement meters
-*  As a Office Installer/ Service adminstrator I would like to see if pipe network functions normally
-*  As a Service adminstrator I would like to get information about critical failures to be able to take actions upon them
-* As a Service adminstrator I would like to install assignment for install and repair
-* As a Service adminstrator I would like to make service tickets
-* As a Service adminstrator I would like to distribute information to users as easy as possible
-* As a Service adminstrator I would like to list malfunctioned devices
+*  As a Service administrator I would like to get information about critical failures to be able to take actions upon them
+* As a Service administrator I would like to list malfunctioning devices
+
+## Declined user stories
+
+* As Office Installer I would like to see issued tickets on general overview to be able to process them faster
+*  As a Office Installer/ Service administrator I would like to see if pipe network functions normally
+* As a Service administrator I would like to install assignment for install and repair
+* As a Service administrator I would like to make service tickets
+* As a Service administrator I would like to distribute information to users as easy as possible
 
 # View Mockup
 
-[Mockup of the application for the Citizen](https://ninjamock.com/s/VJ8TD)  
+Making mockup after design studio held 5.7.   
 <!--
 office installerin appis
 graafit yms detailed lehdelle
@@ -130,7 +134,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 * Portal is available as a website for user (supported browsers in Technical Documentation)
 * Different usergroups have different views of the Portal (Usergroups listed in Definitions)
 * In Portal there is:
- * Message area for available updates, alerts about meters or system and alerts about unusual measuerement data or critical failures
+ * Message area for available updates, alerts about meters or system and alerts about unusual measurement data or critical failures
  * General overview of the sewer network on map
  * Some essential data mined from measurement meters data (average water level etc?)
  * Get raw data through API or downloadable .csv
@@ -138,8 +142,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 	  * Add
 	  * Delete
 	  * Update
-	  * Boot
-	  *
+	  * Boot  
 
 
 # Non-Functional Requirements

@@ -15,8 +15,8 @@ Actor: Service administrator
 
 ## Preinformation
 
-* Service administrator has admin account for the service web page
 * Service administrator has access to the internet
+* Service administrator has admin account for the service web page
 * Service administrator has logged in to the service
 
 ## Use case description
