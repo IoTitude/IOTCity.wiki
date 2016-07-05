@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/wiki/IoTitude/IOTCity/images/logo/IoTitude_logo_subtitle.png "Logo of the IoTitude")
 
-## Accepted user stories
+## Accepted use cases
 
 | Priority| User | Use case | Status | Link |
 | :-: | :-: | :-: | :-: | :-: |
@@ -13,7 +13,7 @@
 | III | Environment official | Get raw data through an API | :-1: | [link](Get-raw-data-through-an-API) |
 
 
-## Declined user stories
+## Declined use cases
 
 | Priority| User | Use case | Status | Link |
 | :-: | :-: | :-: | :-: | :-: |
