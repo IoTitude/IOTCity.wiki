@@ -12,7 +12,8 @@
 5. [Functional Requirements](#functional-requirements)   
 6. [Non-Functional Requirements](#non-functional-requirements)   
 7. [Definitions](#definitions)   
-8. [Testing Notes](#testing-notes)   
+8. [Release Plan](#release-plan)   
+9. [Testing Notes](#testing-notes)   
 
 <!-- /MDTOC -->
 
@@ -68,6 +69,10 @@ The [Field Installer](persoonakuvaukset/#asentaja-2) uses the mobile application
 
 * Communication between Instapp and BaasBox follows the REST principle.
 * Communication between BaasBox and SDN application also follows the REST principle.
+
+# Release Plan
+
+[Instapp release plan](https://github.com/IoTitude/Instapp/wiki/Release-Plan)
 
 # Testing Notes
 
