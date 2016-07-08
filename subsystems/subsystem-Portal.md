@@ -102,7 +102,9 @@ Portal customizes to the needs of the different usergroups.
 
 # View Mockup
 
-Making mockup after design studio held 5.7.   
+![Mockup made with Ninjamock](http://ninjamock.com/s/R9HJD)
+![Mockup made with FluidUI](https://www.fluidui.com/editor/live/preview/p_ATuJSUaPk9wtTt78KovlDBSTf5r2qsds.1467788562669)
+
 <!--
 office installerin appis
 graafit yms detailed lehdelle
@@ -137,7 +139,7 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
  * Message area for available updates, alerts about meters or system and alerts about unusual measurement data or critical failures
  * General overview of the sewer network on map
  * Some essential data mined from measurement meters data (average water level etc?)
- * Get raw data through API or downloadable .csv
+ * Get raw data from database as downloadable .csv
  * List of all KaMUs and ability to:
 	  * Add
 	  * Delete
@@ -157,18 +159,15 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 ### Environment Official
 
 * Login required
-* General overview
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API
-* Access key to API
+* Raw data from database downloadable as .csv or other similar format
 
 ### Office Installer
 
 * Login required
-* General overview
+* General overview of the system components
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API
-* Access key to API
+* Raw data from database downloadable as .csv or other similar format
 * Message area with available updates, alerts about meters or system and alerts about unusual measurement data
 * List of all devices and their status
 * Ability to update meters
@@ -177,10 +176,9 @@ Karttaan checkbox, jolla valita (näkyykö putket, mikä parametri mittari nodel
 ### Service Administrator
 
 * Login required
-* General overview
+* General overview of the system components
 * Essential data mined from measurement meters data (average water level etc?)
-* Documentation to API
-* Access key to API
+* Raw data from database downloadable as .csv or other similar format
 * Message area with available updates, alerts about meters or system and alerts about unusual measurement data
 * List of all devices and their status
 * View to make and send tickets
