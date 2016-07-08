@@ -102,7 +102,7 @@ Portal customizes to the needs of the different usergroups.
 
 # View Mockup
 
-[Mockup made with Ninjamock](http://ninjamock.com/s/R9HJD)
+[Mockup made with Ninjamock](http://ninjamock.com/s/R9HJD)  
 [Mockup made with FluidUI](https://www.fluidui.com/editor/live/preview/p_ATuJSUaPk9wtTt78KovlDBSTf5r2qsds.1467788562669)
 
 <!--
