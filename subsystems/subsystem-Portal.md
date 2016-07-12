@@ -48,9 +48,9 @@ Portal customizes to the needs of the different usergroups.
 #Release plan for Portal 0.1
 | Feature | Status |
 |:----|:----:|
-|Wireframe views| - |
+|Wireframe views| Done |
 |Map integration| - |
-|Login system| - |
+|Login system| Done |
 
 #Release plan for Portal 0.2
 
@@ -59,6 +59,7 @@ Portal customizes to the needs of the different usergroups.
 |Database connection| - |
 |Kaa integration| - |
 |Data visualization tests| - |
+|BaasBox services| - |
 
 #Release plan for Portal 0.3
 
