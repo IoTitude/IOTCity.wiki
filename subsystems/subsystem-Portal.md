@@ -33,14 +33,14 @@ Portal customizes to the needs of the different usergroups.
 | Status | Step |
 |:----|:----|
 | Accepted | Wireframe views |
-| Accepted | Map integration |
+| Denied | Map integration |
 | Accepted | Login system |
 | Accepted | Database connection |
 | Accepted | Kaa integration |
 | Denied | Ticket system |
 | Accepted | Styles |
 | Accepted | Data visualization |
-| Accepted | Message system |
+| Denied | Message system |
 
 
 ##Release plan
@@ -49,17 +49,16 @@ Portal customizes to the needs of the different usergroups.
 | Feature | Status |
 |:----|:----:|
 |Wireframe views| Done |
-|Map integration| - |
 |Login system| Done |
 
 #Release plan for Portal 0.2
 
 | Feature | Status |
 |:----|:----:|
-|Database connection| - |
-|Kaa integration| - |
-|Data visualization tests| - |
-|BaasBox services| - |
+|Database connection| Done |
+|Kaa integration| Almost done |
+|Data visualization tests| Done |
+|BaasBox services| Done |
 
 #Release plan for Portal 0.3
 
@@ -67,7 +66,6 @@ Portal customizes to the needs of the different usergroups.
 |:----|:----:|
 |Styles| - |
 |Data visualization| - |
-|Message system| - |
 
 # Use Cases
 
