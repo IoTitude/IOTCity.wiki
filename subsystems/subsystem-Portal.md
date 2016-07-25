@@ -64,7 +64,7 @@ Portal customizes to the needs of the different usergroups.
 
 | Feature | Status |
 |:----|:----:|
-|Styles| - |
+|Styles| Done |
 |Data visualization| - |
 
 # Use Cases
