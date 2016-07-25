@@ -54,6 +54,7 @@ This chapter gives an overview of the design.
 
 
 ## The Purpose and coverage
+
 <!--
 Introducing the purpose of this document and giving answer to the following questions: Why it has been made? For what purpose it has been made for? Who is it made for?
 
@@ -62,18 +63,33 @@ A list for all the things that are examined in the document; especially if the r
 
 This document contains technical documentation of the IOTCity service.
 
-
-Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the wolrd of IoT services.
+Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the world of IoT services.
 
 ## Product and the environment
 <!--
 Product name, purpose and goals. Cover product's work environment generally: for example, PC, Windows98 and local network.
 -->
 
+IOTCity services purpose is to provide real time information about different parameters of sewer water. These are:
+* Water level
+* Flow rate
+* Electronic conductivity
+
+IOTCity is IoT based service, so its backend is varied bunch of technologies and services, but for the customer to there is only need for a computer with a browser and access to internet.  
+
+
+
 ## Definitions, notations and abbreviations
 <!--
 Explaining all the words and concepts (in alphabetical order), that aren't familiar with the reader(s), or can that cause confusion. It is preferred that these words and concepts are introduced in alphabetical order. For example from ASCII-character set it is defined whether it is 7-bit (e.g ISO 10646) or 8-bit (e.g ISO 8859-1).
 -->
+
+IoT (Internet of Things) = consist of all the devices connected to the Internet
+Backend  
+KaMU  
+AdminKaMU  
+...
+
 
 ## References
 <!--
@@ -98,21 +114,43 @@ Overview of the document's structure, content and organizing; what each chapter 
 Chapter presents an overview of the system that is being established, introduction to the client's environment and application area.
 -->
 
+IOTCity service is provided as a whole package to the customer. Customer don't have to take care of backend or KaMUs, but IoTitude, the service provider will provide all of these.  
+Also maintanence of the KaMUs is done by IoTitude.
+
+KaMUs are installed to desired knot areas of sewer system to get most comprehensive image of the status of the sewer network and condition of it.
+There is no need to dig sewer pipes from the ground, but use already available manholes as a metering spot.
+
+Client gets valuable data about their sewer system condition.  
+First of all the condition of the pipes can be measured by the electronic conduction, because this gives clear image of how much groundwater is leaking to pipes.  
+Water level and flow rate gives clear image of the load the sewer system is on at any given moment.  
+These are great information when there is need to plan for expansions or maintenance of the sewer system.
+
+
 ## Application area's description
 <!--
 Describing the environment for which the product or system is designed for. e.g Tampere University of Techonology's
 the student affairs office's hall reserving system.
 -->
+This service is designed to sewer system of communities, cities and countries.
+Geographical area or number of KaMUs is not the problem because this service is designed to be scalable to any size.
+
 
 ## System's relation with its environment
 <!--
 Define what the system does in this environment, and does the described system use other programs of systems.
 -->
 
+KaMUs are installed to manholes so there is no need to modify sewer system.  
+Installation and maintenance are done by service provider and planned with the client.
+
 ## Setup-environment
 <!--
 Describing the setup environment, where the system runs. e.g what peripheral devices are required, what is expected of the system unit, what features does the program utilize, what setup features limit technical solutions and how are the connections to other computers.
 -->
+
+
+For service to work as effective and to provide most relevant data to customer positioning of the KaMUs must be planned with professionals, that are aware of the complexity of the matter and are familiar on how given sewer system is designed to work.  
+
 
 ## Software-environment
 <!--
