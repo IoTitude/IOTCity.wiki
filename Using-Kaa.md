@@ -15,7 +15,7 @@ Now you should be good to go and create your first tenant. Click on **Tenants** 
 
 ## Tenant admin
 
-Tenant user has a little more actions than Kaa admin user. Tenant user can create applications, developer users and event class families. I've written short explanations of most Kaa components [here]().
+Tenant user has a little more actions than Kaa admin user. Tenant user can create applications, developer users and event class families.
 
 Let's create an application first, as it is really straightforward. Just select **Applications** and **Add application**. Here you fill in the desired name for your application and credentials service. If you don't know which option to choose from, select **Trustful**. The differences between the two choices are
 
