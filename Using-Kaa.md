@@ -17,6 +17,8 @@ Next, you should configure your outgoing email settings to you can create tenant
 
 Now you should be good to go and create your first tenant. Click on **Tenants** and then **Add tenant**. Here input tenant name, username and email as you desire. A temporary password and the username will be sent to the tenant email address. You will be prompted to change the temporary password when first time logging in as the newly created tenant user.
 
+![Create tenant](https://github.com/IoTitude/IOTCity/blob/master/kaa_create_tenant.png)
+
 ## Tenant admin
 
 Tenant user has a little more actions than Kaa admin user. Tenant user can create applications, developer users and event class families.
