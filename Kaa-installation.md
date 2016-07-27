@@ -196,3 +196,4 @@ sudo service kaa-node start
 ```
 You should now be able to access Kaa admin UI on your browser at [http://your-ip:8080/kaaAdmin](http://your-ip:8080/kaaAdmin).
 
+Next I suggest you to read on guide on [using Kaa](https://github.com/IoTitude/IOTCity/wiki/Using-Kaa). I go through different things you should know about users, applications and components in Kaa.
