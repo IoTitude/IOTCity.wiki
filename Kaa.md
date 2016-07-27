@@ -22,4 +22,4 @@ Third party components needed for Kaa are Oracle JDK, PostgreSQL/MariaDB and Zoo
 
 But if you want to only test Kaa and figure out if it's a good choice for your needs, you can install Kaa Sandbox. Sandbox image can be downloaded from [Kaa download page](http://www.kaaproject.org/download-kaa/) and installation guide can be found at [Kaa Sandbox documentation](http://docs.kaaproject.org/display/KAA/Kaa+Sandbox).
 
-If you want to install Kaa on your own system, please check out [Kaa installation](https://github.com/IoTitude/IOTCity/wiki/Kaa-installation). I've also written a dictionary-like document where I explain different components in Kaa which can be found here: [Kaa dictionary](https://github.com/IoTitude/IOTCity/wiki/Kaa-dictionary)
+If you want to install Kaa on your own system, please check out [Kaa installation](https://github.com/IoTitude/IOTCity/wiki/Kaa-installation). I've also written a dictionary-like document where I explain different components in Kaa which can be found here: [Kaa dictionary](https://github.com/IoTitude/IOTCity/wiki/Kaa-dictionary).
