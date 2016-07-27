@@ -28,7 +28,11 @@ Let's create an application first, as it is really straightforward. Just select 
 * Trustful: Any endpoint can register and connect to Kaa cluster
 * Internal: Only specified endpoints can register and connect to Kaa cluster
 
+![Create application](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_create_application.png)
+
 So basically with **Internal** credentials you need to register desired endpoints separately. Click **Add** after you've filled in all the fields. Then we should create a developer user who makes the actual development for your applications. Select **Users** and **Add user**. Fill in the fields and from **Account role** dropdown be sure to select **Tenant developer**. Again, a temporary password will be sent to the specified email address and a password change will be prompted upon login.
+
+![Create developer](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_create_developer.png)
 
 For **Event class families**, and events overall, I've written a separate guide. If you plan on using events in your application, please see the guide [here](https://github.com/IoTitude/IOTCity/wiki/Kaa-events).
 
