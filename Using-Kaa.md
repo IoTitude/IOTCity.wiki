@@ -4,6 +4,8 @@
 
 After you've succesfully installed Kaa you can access the admin UI via [http://your-ip:8080/kaaAdmin](http://your-ip:8080/kaaAdmin). When you visit that address for the first time you will be instructed to create an admin user for Kaa, this user functions basically as a root user. So input your desired, but secure, username and password and login.
 
+[First login](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_first_login.png)
+
 Next, you should configure your outgoing email settings to you can create tenant users and developer users. Click settings on top right corner and select **Outgoing email settings**. Here fill the fields according to your SMTP server configuration. You can use Google's STMP for Gmail if you don't have your own SMTP server, in which case the settings would be accordingly:
 
 * SMTP Protocol: SMTPS
