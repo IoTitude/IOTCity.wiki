@@ -1,6 +1,6 @@
 # Kaa installation
 
-Below I've listed steps for installing Kaa on Ubuntu 14.04 with MariaDB and Cassandra. Other installation guides can be found at [Installation guide](http://docs.kaaproject.org/display/KAA/Installation+guide) site on Kaa's documentation. The guide below is also basically the same guide as the official installation guide on Kaa's documentation, so you may follow that instead.
+Below I've listed steps for installing Kaa on Ubuntu 14.04 with MariaDB and Cassandra. Other installation guides can be found at [Installation guide](http://docs.kaaproject.org/display/KAA/Installation+guide) on Kaa's documentation. The guide below is also basically the same guide as the official installation guide on Kaa's documentation, so you may follow that instead.
 
 #### 1. Common utils
 
@@ -60,7 +60,7 @@ GRANT ALL PRIVILEGES ON *.* TO 'sqladmin'@'localhost' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 CREATE DATABASE kaa;
 ```
-If you want to configure MariaDB in cluster mode, please read the [MariaDB cluster installation](http://docs.kaaproject.org/display/KAA/MariaDB+cluster+installation).
+If you want to configure MariaDB in cluster mode, please read the [MariaDB cluster installation](http://docs.kaaproject.org/display/KAA/MariaDB+cluster+installation) on Kaa's documentation.
 
 #### 4. Zookeeper
 
@@ -194,4 +194,5 @@ sudo service iptables-persistent save
 ```
 sudo service kaa-node start
 ```
-You should now be able to access Kaa admin UI on your browser on http://your-ip:8080/kaaAdmin
+You should now be able to access Kaa admin UI on your browser at [http://your-ip:8080/kaaAdmin](http://your-ip:8080/kaaAdmin).
+
