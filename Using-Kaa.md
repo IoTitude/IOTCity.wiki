@@ -13,6 +13,8 @@ Next, you should configure your outgoing email settings to you can create tenant
 * SMPT Port: 465
 * Username and password are your Gmail username and password
 
+![Outgoing email settings](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_outgoing_email.png)
+
 Now you should be good to go and create your first tenant. Click on **Tenants** and then **Add tenant**. Here input tenant name, username and email as you desire. A temporary password and the username will be sent to the tenant email address. You will be prompted to change the temporary password when first time logging in as the newly created tenant user.
 
 ## Tenant admin
