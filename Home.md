@@ -15,6 +15,8 @@
 
 [Hardware and tool inventory](hardware-and-tool-inventory)
 
+[Kaa](https://github.com/IoTitude/IOTCity/wiki/Kaa)
+
 ##Newsfeed
 
 | Item | Date | 
