@@ -4,71 +4,69 @@
 http://www.cs.tut.fi/ohj/dokumenttipohjat/pohjat/suunnittelu/hytt_drsuunnittelu.doc
 Thank you for the original creators!-->
 
+<!-- MDTOC maxdepth:6 firsth1:1 numbering:0 flatten:0 bullets:1 updateOnSave:1 -->
 
-<!-- MDTOC maxdepth:6 firsth1:1 numbering:1 flatten:0 bullets:0 updateOnSave:1 -->
-
-1. [Introduction](#introduction)   
-&emsp;1.1. [The Purpose and coverage](#the-purpose-and-coverage)   
-&emsp;1.2. [Product and the environment](#product-and-the-environment)   
-&emsp;1.3. [Definitions, notations and abbreviations](#definitions-notations-and-abbreviations)   
-&emsp;1.4. [References](#references)   
-&emsp;1.5. [Document overview](#document-overview)   
-2. [System overview](#system-overview)   
-&emsp;2.1. [Application area's description](#application-areas-description)   
-&emsp;2.2. [System's relation with its environment](#systems-relation-with-its-environment)   
-&emsp;2.3. [Setup-environment](#setup-environment)   
-&emsp;2.4. [Software-environment](#software-environment)   
-&emsp;2.5. [Solution's essential preconditions](#solutions-essential-preconditions)   
-&emsp;2.6. [Contracts and standards](#contracts-and-standards)   
-3. [Description of the architecture](#description-of-the-architecture)   
-&emsp;3.1. [Designing principles](#designing-principles)   
-&emsp;3.2. [Software architecture, modules and processes.](#software-architecture-modules-and-processes)   
-&emsp;&emsp;3.2.1. [KaMU activation process](#kamu-activation-process)   
-&emsp;3.3. [Database architecture](#database-architecture)   
-&emsp;&emsp;3.3.1. [BaasBox JSON data format](#baasbox-json-data-format)   
-&emsp;3.4. [Error and exception handling](#error-and-exception-handling)   
-4. [Module/Class/Process-descriptions](#moduleclassprocess-descriptions)   
-&emsp;4.1. [Module X (of each module, an own subsection 4.i)](#module-x-of-each-module-an-own-subsection-4i)   
-&emsp;&emsp;4.1.1. [Module overview](#module-overview)   
-&emsp;&emsp;4.1.2. [Interface in general](#interface-in-general)   
-&emsp;&emsp;4.1.3. [Interface functions](#interface-functions)   
-&emsp;&emsp;4.1.4. [Implementation of the module](#implementation-of-the-module)   
-&emsp;&emsp;4.1.5. [Error handling](#error-handling)   
-&emsp;4.2. [Prefabricated parts and special technical solutions](#prefabricated-parts-and-special-technical-solutions)   
-5. [Abandoned implementation options](#abandoned-implementation-options)   
-6. [Thoughts of follow-up development](#thoughts-of-follow-up-development)   
-7. [Additionally: open thoughts](#additionally-open-thoughts)   
+   - [The Purpose and coverage](#the-purpose-and-coverage)   
+   - [Product and the environment](#product-and-the-environment)   
+   - [Definitions, notations and abbreviations](#definitions-notations-and-abbreviations)   
+- [System overview](#system-overview)   
+   - [Application area's description](#application-areas-description)   
+   - [System's relation with its environment](#systems-relation-with-its-environment)   
+   - [Setup-environment](#setup-environment)   
+   - [Software-environment](#software-environment)   
+   - [Solution's essential preconditions](#solutions-essential-preconditions)   
+- [Description of the architecture](#description-of-the-architecture)   
+   - [Designing principles](#designing-principles)   
+      - [KaMU activation process](#kamu-activation-process)   
+      - [BaasBox JSON data format](#baasbox-json-data-format)   
+- [Module descriptions](#module-descriptions)   
+   - [BaasBox](#baasbox)   
+      - [Module overview](#module-overview)   
+      - [Interface functions](#interface-functions)   
+      - [Implementation of the module](#implementation-of-the-module)   
+      - [Error handling](#error-handling)   
+   - [Instapp](#instapp)   
+      - [Module overview](#module-overview-1)   
+      - [Interface functions](#interface-functions-1)   
+      - [Implementation of the module](#implementation-of-the-module-1)   
+      - [Error handling](#error-handling-1)   
+   - [Portal](#portal)   
+      - [Module overview](#module-overview-2)   
+      - [Interface functions](#interface-functions-2)   
+      - [Implementation of the module](#implementation-of-the-module-2)   
+   - [KaMU](#kamu)   
+      - [Module overview](#module-overview-3)   
+      - [Interface functions](#interface-functions-3)   
+      - [Implementation of the module](#implementation-of-the-module-3)   
+      - [Error handling](#error-handling-2)   
+   - [AdminKaMU-REST](#adminkamu-rest)   
+      - [Module overview](#module-overview-4)   
+      - [Interface functions](#interface-functions-4)   
+      - [Error handling](#error-handling-3)   
+   - [AdminKaMU](#adminkamu)   
+      - [Module overview](#module-overview-5)   
+      - [Interface functions](#interface-functions-5)   
+      - [Implementation of the module](#implementation-of-the-module-4)   
+      - [Error handling](#error-handling-4)   
+   - [Testchain](#testchain)   
+      - [Module overview](#module-overview-6)   
+      - [Interface functions](#interface-functions-6)   
+      - [Implementation of the module](#implementation-of-the-module-5)   
+      - [Error handling](#error-handling-5)   
+- [Abandoned implementation options](#abandoned-implementation-options)   
+- [Thoughts of follow-up development](#thoughts-of-follow-up-development)   
 
 <!-- /MDTOC -->
 
 <hr>
 
-
-# Introduction
-
-<!--
-This chapter gives an overview of the design.
--->
-
-
-
-
 ## The Purpose and coverage
-
-<!--
-Introducing the purpose of this document and giving answer to the following questions: Why it has been made? For what purpose it has been made for? Who is it made for?
-
-A list for all the things that are examined in the document; especially if the reader isn't used to reading design documents.
--->
 
 This document contains technical documentation of the IOTCity service.
 
-Goal of this Challenge is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the world of IoT services.
+Goal of Challenge Factory 2016 is to gather interested students and organizations together. By solving problems and building systems we get to know what is happening in the world of IoT services.
 
 ## Product and the environment
-<!--
-Product name, purpose and goals. Cover product's work environment generally: for example, PC, Windows98 and local network.
--->
 
 IOTCity services purpose is to provide real time information about different parameters of sewer water. These are:
 * Water level
@@ -80,39 +78,24 @@ IOTCity is IoT based service, so its backend is varied bunch of technologies and
 
 
 ## Definitions, notations and abbreviations
-<!--
-Explaining all the words and concepts (in alphabetical order), that aren't familiar with the reader(s), or can that cause confusion. It is preferred that these words and concepts are introduced in alphabetical order. For example from ASCII-character set it is defined whether it is 7-bit (e.g ISO 10646) or 8-bit (e.g ISO 8859-1).
--->
 
-IoT (Internet of Things) = consist of all the devices connected to the Internet
-Backend  
-KaMU  
-AdminKaMU  
-...
+IoT = (Internet of Things) consist of all the devices connected to the Internet   
+Backend = Consists of all things that are required for the service to run that are invisible to the customer.  
+KaMU = Measurement unit software. When spoken means software and physical measurement unit  
+AdminKaMU = Administration tool to control, update and profile KaMU measurement units  
+API = programming interface which allows different services to exchange data  
+Service = In non technical context it means the IOTCity service. In technical context it means some part of the whole system, which can be used by other parts of the system  
+Subsystem = Parts of the IOTCity service [listed here](https://github.com/IoTitude/IOTCity/wiki/Requirement-Specification#sectors-of-the-iotcity-service)  
+SDN = Software defined network, which is used to add security to our connection between KaMUs and backend
+SDN controller = Controls traffic from the Internet to IOTCity servers   
+SUT = System under test. Used in testing  
+Scrum = [Agile software development framework](https://en.wikipedia.org/wiki/Scrum_(software_development)  
+Backlog = Board where development team gathers tasks which to execute on sprint  
+Sprint = basic time unit of development team (we used two week sprints)
+Techonology stack = Concept that consists of all of the technologies used on development
 
-
-## References
-<!--
-Listing all references from other sources (documents, standards, manuals, style guidelines etc.) in alphabetical order.
-Name, version, date and source should be found from references. Reference examples:
-
--Documents, that have be references (e.g definition)
--Documents concerning the system or its building
--Additional information
--(coding)style guidelines.
--Whether the design doesn't cover the whole definition, it is mentioned here. At the same time it is clarified whether other documents of the designing phase do exist.
-e.g database or user interface design could've been separated as an own document.
--->
-
-## Document overview
-<!--
-Overview of the document's structure, content and organizing; what each chapter is about. This is important especially if the reader isn't used to reading design documents.  Whether the first chapter is, in its entirety, in the same page as this section (1.5 Document overview) or it is very short, it needs no mention in this section. Instead you can start from chapter 2. Each chapter's content should give more insight about the subject than the chapter's entry in the table of contents. All possible supplements are illustrated here, e.g supplements 1-4 contain system's main class diagrams.
--->
 
 # System overview
-<!--
-Chapter presents an overview of the system that is being established, introduction to the client's environment and application area.
--->
 
 IOTCity service is provided as a whole package to the customer. Customer don't have to take care of backend or KaMUs, but IoTitude, the service provider will provide all of these.  
 Also maintanence of the KaMUs is done by IoTitude.
@@ -120,200 +103,281 @@ Also maintanence of the KaMUs is done by IoTitude.
 KaMUs are installed to desired knot areas of sewer system to get most comprehensive image of the status of the sewer network and condition of it.
 There is no need to dig sewer pipes from the ground, but use already available manholes as a metering spot.
 
-Client gets valuable data about their sewer system condition.  
+Customer gets valuable data about their sewer system condition.  
 First of all the condition of the pipes can be measured by the electronic conduction, because this gives clear image of how much groundwater is leaking to pipes.  
 Water level and flow rate gives clear image of the load the sewer system is on at any given moment.  
 These are great information when there is need to plan for expansions or maintenance of the sewer system.
 
 
 ## Application area's description
-<!--
-Describing the environment for which the product or system is designed for. e.g Tampere University of Techonology's
-the student affairs office's hall reserving system.
--->
+
+Our service is a working proof of consept of the IoT based metering system.  
 This service is designed to sewer system of communities, cities and countries.
 Geographical area or number of KaMUs is not the problem because this service is designed to be scalable to any size.
 
 
 ## System's relation with its environment
-<!--
-Define what the system does in this environment, and does the described system use other programs of systems.
--->
 
-KaMUs are installed to manholes so there is no need to modify sewer system.  
-Installation and maintenance are done by service provider and planned with the client.
+KaMUs are designed to be installed to manholes so there is no need to modify sewer system.  
+
+For service to work as effective and to provide most relevant data to customer positioning of the KaMUs must be planned with professionals, that are aware of the complexity of the matter and are familiar on how given sewer system is designed to work.
 
 ## Setup-environment
-<!--
-Describing the setup environment, where the system runs. e.g what peripheral devices are required, what is expected of the system unit, what features does the program utilize, what setup features limit technical solutions and how are the connections to other computers.
--->
 
+Networking between KaMUs and backend infrastructure is run through SDN network provided by Overflow. System will function without SDN but then it becomes more vulnerable.
 
-For service to work as effective and to provide most relevant data to customer positioning of the KaMUs must be planned with professionals, that are aware of the complexity of the matter and are familiar on how given sewer system is designed to work.  
+All subsystems are run in Docker containers so there is no specific requirements for the server units.  
+For added security we are using SDN technology to be sure that measurement data is not manipulated on the way to our servers.
+
 
 
 ## Software-environment
-<!--
-Describing the system's software-environment with exact versions: operating system, compiler, other tools, database software, data communications software, internet browser, connections with other software and applications as well as other programs that are running simultaneously with the system. Explaining the developing- and testing environment if necessary.
--->
+
+* [BaasBox 0.9.5](https://github.com/IoTitude/BaasBox)
+
+* [Instapp](https://github.com/IoTitude/Instapp)
+  * Ionic Framework 1.7.14
+  * BaasBox 0.9.5
+
+
+* [Portal](https://github.com/IoTitude/Portal)
+  * NodeJS 6.X
+  * Angular2 rc 6
+    * [Package.json for dependencies](https://github.com/IoTitude/Portal/blob/master/package.json)
+  * [Custom BaasBox service plugins](https://github.com/IoTitude/Portal/tree/master/app/services)
+
+
+* [KaMU and AdminKamu](https://github.com/IoTitude/KaMU)
+  * Kaa 0.9.0
+  * Oracle JDK 8
+  * MariaDB 5.5
+  * Zookeeper 3.4.5
+  * Cassandra 3.5
+  * Baasbox 0.9.5
+  * OrientDB 1.7.10
+
+
+* [AdminKaMU-REST](https://github.com/IoTitude/AdminKaMU-REST)
+  * GlassFish 4.1
+  * Oracle JDK 7 Update 65+
+  * Postman Chrome App 4.4.2
+  * Google Chrome Version 51.0.2704.106 (64-bit)
+  * Cloned AdminKaMU-REST
+  * WizTools.org RESTClient 3.6
+
+
+* [SimDataGen (SDG)](https://github.com/IoTitude/SimDataGen)
+  * Python 2.7.6
+  * Cassandra 2.2.6.
+  * cqlsh 5.0.1.
+  * pip 8.1.2.
+  * matplotlib 1.3.1
+  * SimDataGen repository
+
+
+* [KaaContainer](https://github.com/IoTitude/KaaContainer)
+  * Kaa 0.9.0
+  * MariaDB 5.5
+  * Cassandra 2.2.6
+  * ZooKeeper 3.4.6
+
+
+* [Testchain](https://github.com/IoTitude/Jenkins)
+  * Jenkins 1.651.2
+  * docker  Version  1.11.2
+  * java version "1.8.0_91"
+  * Mozilla firefox 46.0
+  * Robot Framework 3.0 (Python 2.7.6 on linux2)
+  * Robot Framework-ExtendedSelenium2Library 0.9.1
+  * Karma 1.1.2
+  * Karma-jasmine 1.0.2
+  * Karma-phantomjs-launcher 1.0.1
+
 
 ## Solution's essential preconditions
-<!--
-Mentioning the essential preconditions. They are often demands of the client. They can be e.g implementing equipment, software, laws or regulations, response time, legitimacy, security and programming language. Here can be also mentioned a guide to the document and the code's comments, variables and functions.
--->
 
-## Contracts and standards
-<!--
-If any methods (design methods, depiction styles, documentation models etc.) are used against agreements or standards, they are mentioned. Describing possible pre-made parts and their naming conventions (a reference to supplement or documentation, if necessary). Any directives, authority orders or guidelines are mentioned if they affect the designing.
-Here they can be mentioned by name and in section 1.5 their source in full detail. If necessary it should be also mentioned whether the project documentation is confidential or not. Sharing, storing, deleting of old versions etc. are things related to confidentiality.
--->
+For customer the only demand is to have KaMU locations assigned. After that IoTCity installer will proceed to install KaMUs and activate them for reading.  
+To view information customer need computer with the internet access and login credentials for IOTCity service site: Portal.
 
 # Description of the architecture
-<!--
-This is the designing document's most important section. This chapter holds all the things that everyone working with the implementation of the system must know and understand. Chapter depicts (with justification), among other things, designing principles, technology choices and software architecture in general. Dividing into subsections in the way this chapter presents might not be the most optimal, instead it should be considered what would be the most rational order to presenting the contents of this chapter. E.g sections 3.1 and 3.2 should be merged sometimes.
--->
+
 
 ## Designing principles
-<!--
-This section represents the "basic philosophy" of the implementation of the system that is being developed. Philosophy defines a simple set of basic concepts and rules, by which some of the designing decisions of the present and future are made. Basic concepts and rules can be related to some of the section 3.2's architecture description's essential modules so firmly, that their description should be moved here (or even merge sections 3.1 and 3.2). Technology choices and be part of the "rules" as well. Philosophy can be thought as containing the things about the system's implementation that are most likely going stay unchanged during the whole project. Philosophy eases communication between the executors and standardize the designing solutions in different parts of the system. For example:
 
-Control system is implemented in a micro controller without operating system support.
-The system is divided into following: hardware-abstraction level, operating system level and application module level.
-The purpose of the hardware-abstraction level is to hide the used circuit card's feature, so that the implementing platform is changeable later if necessary.
-Operating system executes the scheduling and abortion handling of the application module level.
-Application module level's modules are either passive (libraries) or active (processes). Examples of the module types are found in e.g reference x, which contains skeletons of their code.
-For each external abortion source, an active application module which handles abortion is defined.
-E.g class and event sequence charts can be used to clarify the description.
--->
-
-## Software architecture, modules and processes.
-<!--
-This section portrays in great detail the software's division into subsystems, programs, processes, modules, packages and/or classes. Also communication between the modules is depicted by event sequence charts. "Premade parts", aka parts that are from elsewhere "as is" or as edited, should be separated from the modules. These matters can be depicted in e.g a module chart with different emphasis.
-Here you can also show different naming conventions, references to style guide etc. all things that are related to the implementation of the modules.
--->
+Our service is designed to be run in Docker containers. This will give us ability to deploy our service components to servers with varied hardware and operating systems.  
+Our solution consists of as much ready made components as possible to accerlate software development.  
+Also most of our technologies are cutting edge and constantly evolving, so some solutions made are not going to work if same versions are not used to construct this again.
 
 ### KaMU activation process
 
 ![kamu-activation-sequence.png](images/architecture/kamu-activation-sequence.png)
 
-## Database architecture
-<!--
-This section presents files and databases, division into files and/or databases, links between files and databases, the organizing of files and databases, used database software (if there is), protection, recovery, insurance, maintenance, administration. Structure of the files and databases should be described (e.g charts aka relation depictions, if the implementation is done via relational database). In the design document, data content descriptions are converted into descriptions of the physical database. E.g when using a relational database, all the possible inheritance- and other relations of the definition document's data content are "unpacked" here. Also all the indexes required for the navigation are defined. Based of the description, one should be able to write the database when creating the necessary SQL-language's, create table- and create index- statements. Database solutions and files are depicted:
-
-Solution overview, databases, files and relations between them
-software and systems using the database
-database's support software (e.g insurance, recovery, testing)
-of databases and files
-database structure (class diagram with explanation)
-descriptions of the file's structs' fields and database's  tables:
-field name or ID
-meaning of the field
-field length and shape
-allowed values type
-processing- and calculation rules
-relations with other files
-updating criteria and habits
-status requirements
-administration aspects
-insurance aspects
-safety aspects
--->
-
 ### BaasBox JSON data format
 
 [Instapp/Data specification](https://github.com/IoTitude/Instapp/wiki/Data-specification)
 
-## Error and exception handling
-<!--
-Error and exception handling on a general (architectural) level. In chapter 4 it is depicted in detail on a modular level.
-Error message texts should be attached in the design phase (it would be better to think about them already in definition phase). In regards of exception handling, following matters should be taken into consideration:
 
-general exception handling rules
-general modules to handle errors
-detection of error messages
-storing of error messages (memory, disk)
-grouping of error messages (seriousness, user or system)
+# Module descriptions
 
-error message texts. Execution in abnormal situations belongs to the definition document, but in should be taken into consideration at the latest in the design phase. E.g how the system acts during power shortage: "does it stand up itself" or "does it get stuck"
--->
-
-# Module/Class/Process-descriptions
-<!--
-This chapter's chapter structure is designed to fit the program's architecture: If one-dimensional division is enough, the portrayed method should be used (4.1 Module X, 4.2 Module Y...). If the program is divided e.g in packages, which contain several classes, it is recommended to make an own section for each package, whose subsection each class is described.
-In extensive undertakings each package's or subsystem's internal structure is written on a separate design document. Of each module their function, connections to other parts, interface and implementation aspects are presented. Technical details must be explained so thoroughly, that by their description you can perform module testing as black box testing.
--->
-
-## Module X (of each module, an own subsection 4.i)
+## BaasBox
 
 ### Module overview
-<!--
-Module name: module type: (class, function, process, package, subsystem, library) Overview: short description of the module - why does it exist, what it does. Clients: what/which types of parts of the system need this part's services (in case of a general use component this section is missing). Relations and connections to other modules: Short description, how the module takes advantage of other modules and services in its environment (can often be merged into overview).
--->
 
-### Interface in general
-<!--
-General description of the services and interface functions the module provides (e.g handling of error situations). In some cases it is recommended to give examples of module's usage by describing the communication between the client and the module e.g via an event-sequence chart. Mentions of the possible public constants of the interface etc. definitions, possible capacity limits and changing them, status info stored by the module etc.
--->
+BaaxBox works as an backend for Instapp, Portal and AdminKamu.  
+It has KaMU database that holds information about active measurement units.  
+Also it was planned to have user database, but it was not implemented due to time restrictions.  
+It has plugins that integrate different system components together.
+### Interface functions
+
+* REST Api
+  * login
+  * getKamuCollection
+  * getProfileCollection
+* BaasBox plugin Api
+  * Update profile
+  * Update software
+  * Restart
+  * Enable/disable KaMU toggle
+  * Check enabled/disabled status of the device for the SDN controller
+### Implementation of the module
+
+Lightweight library with shared functions. Basic javascripting.
+It uses BaasBoxes REST Api and builds on that.
+### Error handling
+
+Basic try/catch error handling. Returns error messages.
+
+## Instapp
+
+### Module overview
+
+Instapp is installation software for installer of the measurement unit. It is run on android phone.  
+It uses BaasBox as a backend and database.  
+It can set KaMUs to enabled or disabled state.
+### Interface functions
+
+* List all KaMUs
+* QR reader
+* Toggle KaMU status
+* login
+### Implementation of the module
+
+It uses Ionic Framework which is 100% re-usable.  
+BaasBox is re-usable. Everything else is angular specific.
+It is written with simplicity in mind but executed as complex as possible.
+### Error handling
+
+
+Error handling could be more robust, but it returns basic errors.
+
+## Portal
+### Module overview
+
+Portal is used as a tool to view status of the system components and manage KaMUs. It uses BaasBox plugins to manage KaMUs.  
+It also uses Zeppelin and Spark to mine and draw charts of measurement data.
+### Interface functions
+
+* View status of the system components (Kaa, Cassandra and BaasBox)
+* Downloading of the measurement data was not implemented due to time limitations
+* List of KaMUs
+  * Update, change profile and boot KaMUs
+  * View recent measurement data of single KaMU as a chart
+### Implementation of the module
+
+Portal uses BaasBox plugins to manage KaMUs.  
+View components are done with basic html/css and javascript, angular2-material and ng2-material. Components and are re-usable and are re-used in component many times.  
+
+## KaMU
+
+### Module overview
+
+KaMU is measurement application that is located inside measurement unit in sewer.  
+It is used to send measurement data from measurement unit to IOTCity backend.
 
 ### Interface functions
-<!--
-Here, in each subsection, is described each interface function separately.
 
-Function name
-Function parameters and return value.
-Operation: what the function does.
-Pre-terms: describe what each program's state has to be before the function call
-Post-terms: describe what each program's state has the be after the function call (side effects?)
-Error situations: exceptions and other error situations, operation when pre-terms do not apply when called.
--->
-
+* Send registration information to AdminKaMU-REST
+* Receive profiles
+* Update KaMU
+* Reboot
+* Send measurement data to backend
 ### Implementation of the module
-<!--
-Can be given orders for implementations when necessary. For example:
 
-Thoughts about the implementation of the inner databases.
-Thoughts about the algorithms that are being used.
-Known possibly re-usable components.
-Whether the module is complex, you can use pseudo code, activity charts etc. A separate module-design document can be made if necessary.
--->
-
+KaMU uses a lot of Kaa platforms functions. Most complexity comes with the implementation parts with Kaa.
+Led class can be reused to any raspberry pi device.  
+All events work with most of Kaa versions with some minor configurations.
 ### Error handling
-<!--
-Description of the handling of errors and exceptions on a modular level.
--->
 
-## Prefabricated parts and special technical solutions
-<!--
-In the event that there are prefabricated parts or so called external component, the following is reported:
+Error handling is handled with try catch sequencing the code.
 
-From where they have been received
-To where are they set
-Usage
-Other relevant information (so that someone else could build the implementation). In the event that some things deviate from the usual working methods of the project. "Solutions that deviate from the traditional methods of the field", of which an employee of the field might not guess instantly. E.g following thing, provided that it is necessary:
+## AdminKaMU-REST
 
-protection, safety
-insurance
-recovery
-maintenance
-flexibility
-portability or mobility. Especially if some special or deviating method to do something. Tools that are being used for the implementation can also be mentioned here, in the event that is really relevant to mention already in this (design) stage (rare and not recommended, e.g B-translator's version 2.77 which supports D-library 4.56). Project plan should have accurate information in regards of the tools. For example whether the program can recover automatically after a power outage or from operating system "crashing"?
--->
+### Module overview
+
+AdminKaMU-REST is a management service for KaMU devices.  
+User can control KaMUs with Portal service. All commands go through BaasBox to AdminKaMU-REST.
+### Interface functions
+
+* Transmit data in between BaasBox and AdminKaMU
+### Error handling
+
+* For most of the project it has returned 500 response
+## AdminKaMU
+
+### Module overview
+
+AdminKaMU-REST is a management tool for KaMU devices.  
+User can control KaMUs with Portal service. All commands go through AdminKaMU-REST to AdminKaMU.
+### Interface functions
+
+* Fetch all devices from BaasBox
+* Register devices to BaasBox
+* Import its own endpoint hash to BaasBox
+* Send profile change, reboot and update calls to KaMUs
+### Implementation of the module
+
+Event and BaasBox classes can be re-used.
+### Error handling
+
+* For most of the project it has returned 500 response
+
+## Testchain
+
+### Module overview
+
+Testchain is for developer to get instant feedback of his committed change.  
+It fetches latest builds of Instapp and Portal and runs end to end tests against them.
+### Interface functions
+
+* Fetch newest builds of Instapp and Portal from repositories
+* Fetch newest tests from test repository
+* Run tests
+* Return test results
+### Implementation of the module
+
+Jenkins setup can be re-used out-of-the-box.  
+Other containers are specifically fabricated to do particular things.
+Script that is run inside container is usually more complex than the container creation script.  
+Tests and container configuration files can be copied and altered easily.
+### Error handling
+
+If something broke while building SUTs or tests there is cleaner Jenkins job, that destroys all the containers started by Jenkins.
 
 # Abandoned implementation options
-<!--
-Thought but abandoned execution options are recommended to document with justifications to some chapter or section with dates. Then the next reader of the document can see the alternative solutions that have been thought of. Also if you are going to read the design document later it can be hard to recall what things had been thought of when creating the system.
 
-In the conclusion of the project, the abandoned implementation options are gathered.
--->
+When [requirements specification](https://github.com/IoTitude/IOTCity/wiki/Requirement-Specification) is compared to ready PoC there are some usecases that were not implemented.  
+This is because we worked on scrum development mode which focuses to prioritize backlog items and deliver working product every sprint. This allowed us to focus getting most critical functions to work and deliver working solution on time.  
+Dashboard application was left to mockup stage, because that was not important when looking at the epic story and its requirements.
+Also functionality of Portal was stripped to demonstrate our technology stack working end to end.
+
 
 # Thoughts of follow-up development
-<!--
-Useful thoughts collected during the project, which aren't designed more accurately or implemented considering the limitations (lack of time, money, resources or skills) of this project. Thoughts on follow-up development should be numbered so that referencing to them would be easier later. Date and proposer's name(initials) help in the post mortem, if the project surprisingly ends up receiving additional funding for follow-up development later. At the end of the project this chapter is collected in the end of the project plan. Thoughts on follow-up development could also be portrayed as an own supplement.
--->
 
-# Additionally: open thoughts
+If we would have month or two more time we would focus on hardening our technology stack and work on edge cases.  
+Zeppelin and Spark or some similar data mining and presentation software would be properly put to container.  
+There should be more test cases written to recognize edge cases and to fill pass requirements.  
+Running in Rancher environment could be optimized and our KaMU developers feel like KaMU should be rewritten.  
+Client server development will be continued. Port opening will be automated and connection handling stabilized at least up to 1000 connections.
 
-<!--
-This chapter is unofficial and it shouldn't exist at the end of the project. Open, or things that require resolution, are marked here during the project's lifetime, so that they could be remembered to resolve before document's completion. -->
 
 [Back to top](#)  
