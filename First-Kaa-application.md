@@ -88,7 +88,7 @@ This attaches our client to an endpoint. ID and token can be anything you want, 
 EventFamilyFactory eventFamilyFactory = kaaClient.getEventFamilyFactory();
 TestEventClassFamily tecf = eventFamilyFactory.getTestEventClassFamily();
 ```
-In Kaa there are two ways to send an event: send the event to all endpoints, or just a specific endpoint. In this guide, I'll only show sending event to all endpoints and if you want to check out the other option I suggest that you read about it on Messaging across endpoints on Kaa's documentation http://docs.kaaproject.org/display/KAA/Messaging+across+endpoints
+In Kaa there are two ways to send an event: send the event to all endpoints, or just a specific endpoint. In this guide, I'll only show sending event to all endpoints and if you want to check out the other option I suggest that you read about it on [Messaging across endpoints](http://docs.kaaproject.org/display/KAA/Messaging+across+endpoints) on Kaa's documentation 
 ```
 tecf.sendEventToAll(new SimpleEvent(1, "This is an event."));
 ```
@@ -105,4 +105,4 @@ tecf.addListener(new TestEventClassFamily.Listener() {
 ```
 On this listener we override the abstract method onEvent for our SimpleEvent event. Then we write an output with the sent integer, message and source.
 
-And that's it! You've created your first working Kaa application using notifications, events and logging. If you're hungry for more, check out Programming guide on Kaa's documentation http://docs.kaaproject.org/display/KAA/Programming+guide.
+And that's it! You've created your first working Kaa application using notifications, events and logging. If you're hungry for more, check out [Programming guide](http://docs.kaaproject.org/display/KAA/Programming+guide) on Kaa's documentation.
