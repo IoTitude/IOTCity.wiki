@@ -52,9 +52,9 @@ kaaClient.addTopicListListener(new NotificationTopicListListener() {
 Now, let's login to our developer user on Kaa Administrator UI. Select your application and **Notification topics** and click the envelope button on your topic. Here you can send a notification to your applications on that endpoint group which the topic is assigned to. When you've filled the notification body, press the **Send** button and you should see from your application's logs that you received the notification successfully.
 
 ![Send notification](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_send_notification.png)
-
+```
 INFO org.kaaproject.kaa.client.channel.impl.DefaultChannelManager - Received notification {"message": "Hello from Kaa!"} for topic with id 65538
-
+```
 Next, let's test sending data to Cassandra. This is pretty straightforward and doesn't require than just a few lines of code. Add these lines to your method:
 ```
 kaaClient.setLogUploadStrategy(new RecordCountLogUploadStrategy(1));
