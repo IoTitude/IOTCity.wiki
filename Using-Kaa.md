@@ -1,6 +1,8 @@
 # Using Kaa
 
-**Please note!** On this guide I will not go through every single component on Kaa's Administrator UI. For a more comprehensive guide, please refer to [Administrator UI guide](http://docs.kaaproject.org/display/KAA/Administration+UI+guide) on Kaa's documentation.
+**Please note!** On this guide, I will not go through every single component on Kaa's Administrator UI. For a more comprehensive guide, please refer to [Administrator UI guide](http://docs.kaaproject.org/display/KAA/Administration+UI+guide) on Kaa's documentation.
+
+Also, note that all these actions can be done with REST API calls. For information on Kaa's REST API, please refer to [Admin REST API](http://docs.kaaproject.org/display/KAA/Admin+REST+API) on Kaa's documentation.
 
 ## Kaa admin
 
