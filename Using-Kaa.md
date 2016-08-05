@@ -1,5 +1,7 @@
 # Using Kaa
 
+**Please note!** On this guide I will not go through every single component on Kaa's Administrator UI. For a more comprehensive guide, please refer to [Administrator UI guide](http://docs.kaaproject.org/display/KAA/Administration+UI+guide) on Kaa's documentation.
+
 ## Kaa admin
 
 After you've succesfully installed Kaa you can access the admin UI via [http://your-ip:8080/kaaAdmin](http://your-ip:8080/kaaAdmin). When you visit that address for the first time you will be instructed to create an admin user for Kaa, this user functions basically as a root user. So input your desired, but secure, username and password and login.
@@ -77,3 +79,5 @@ Now we are ready to create and generate an SDK package. SDK package contains all
 ![Create SDK profile](https://raw.githubusercontent.com/IoTitude/IOTCity/master/kaa_sdk_profile_creation.png)
 
 Now you're able to generate your SDK package. Kaa supports Java, C, C++, Objective-C and Android platforms, so select which ever suits your needs the best. All of them will contain the same things and Kaa will create the whole package automatically for you. I'm personally going to generate my SDK for Java, and the small application example will be written in Java.
+
+To continue with this tutorial, please read my guide on creating your [first Kaa application](https://github.com/IoTitude/IOTCity/wiki/First-Kaa-application).
