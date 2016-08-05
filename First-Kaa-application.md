@@ -1,4 +1,4 @@
-In this guide, I go through how to write your first Kaa application in Java. I will use the configurations from my Using Kaa guide. This guide includes:
+In this guide, I go through how to write your first Kaa application in Java. I will use the configurations from my [Using Kaa](https://github.com/IoTitude/IOTCity/wiki/Using-Kaa) guide. This guide includes:
 
 * Basic Kaa client creation
 * Notification sending
