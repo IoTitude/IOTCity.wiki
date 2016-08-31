@@ -4,13 +4,13 @@
 
 | Priority| User | Use case | Status | Link |
 | :-: | :-: | :-: | :-: | :-: |
-| I | Office installer | Update and configure measurement meters | :-1:  | [link](Update-measurement-meters) |
-| I | Field installer | Enable the meter after installation | :-1: | [link](Enable-the-meter-after-installation) |
-| II | Field installer | Receive work assignments from office installer | :-1: | [link](Receive-work-assignments-from-office-installer) |
-| II | Field installer  | Verify the installation | :-1: | [link](Verify-the-installation) |
-| II | Resident | Overview the sewer network | :-1: | [link](Overview-the-sewer-network) |
-| III | Office installer | Get detailed overview | :-1: | [link](Get-detailed-overview-office) |
-| III | Environment official | Get raw data through an API | :-1: | [link](Get-raw-data-through-an-API) |
+| I | Office installer | Update and configure measurement meters | :+1:  | [link](Update-measurement-meters) |
+| I | Field installer | Enable the meter after installation | :+1: | [link](Enable-the-meter-after-installation) |
+| II | Field installer | Receive work assignments from office installer | :+1: | [link](Receive-work-assignments-from-office-installer) |
+| II | Field installer  | Verify the installation | :+1: | [link](Verify-the-installation) |
+| II | Resident | Overview the sewer network | :+1: | [link](Overview-the-sewer-network) |
+| III | Office installer | Get detailed overview | :+1: | [link](Get-detailed-overview-office) |
+| III | Environment official | Get raw data through an API | :+1: | [link](Get-raw-data-through-an-API) |
 
 
 ## Declined use cases
